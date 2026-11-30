@@ -1,4 +1,41 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html><html spellcheck="false"><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}/* живые котики */
+:is(.room,svg.cat,.catpick svg,.ava svg) .a-tail{transform-origin:138px 196px;animation:kTail 2.8s ease-in-out infinite}
+@keyframes kTail{0%,100%{transform:rotate(0)}30%{transform:rotate(-10deg)}60%{transform:rotate(4deg)}}
+:is(.room,svg.cat,.catpick svg,.ava svg) .a-head{transform-origin:100px 150px;animation:kHead 8s ease-in-out infinite}
+@keyframes kHead{0%,55%,100%{transform:rotate(0)}65%{transform:rotate(-6deg)}78%{transform:rotate(5deg)}88%{transform:rotate(0)}}
+:is(.room,svg.cat,.catpick svg,.ava svg) .a-eye{transform-origin:100px 88px;animation:kBlink 4.6s infinite}
+@keyframes kBlink{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.08)}}
+.rpet{cursor:pointer}
+.rpet .zz{opacity:0}
+.rpet.sleep .zz{animation:kZz 2.4s ease-in-out infinite}
+@keyframes kZz{0%{opacity:0;transform:translate(0,0)}30%{opacity:1}100%{opacity:0;transform:translate(14px,-22px)}}
+.rpet.sleep .a-tail,.rpet.sleep .a-head{animation-duration:9s}
+.rpet.sleep .rbody{animation:kBreath 3s ease-in-out infinite;transform-origin:100px 210px}
+@keyframes kBreath{0%,100%{transform:scale(1,1)}50%{transform:scale(1.02,.98)}}
+.rflip{transition:transform .3s}.rflip.left{transform:scaleX(-1)}
+.rpet.walking .rbody{animation:kWalk .45s ease-in-out infinite;transform-origin:100px 210px}
+@keyframes kWalk{0%,100%{transform:translateY(0) rotate(0)}25%{transform:translateY(-4px) rotate(-2deg)}75%{transform:translateY(-4px) rotate(2deg)}}
+.rpet.play .rbody{animation:kPlay .6s ease-in-out infinite;transform-origin:100px 210px}
+@keyframes kPlay{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+.rpet.eat .a-head{animation:kEat .8s ease-in-out infinite}
+@keyframes kEat{0%,100%{transform:rotate(0) translateY(0)}50%{transform:rotate(4deg) translateY(8px)}}
+.rpet.hid{opacity:.18;transition:opacity 1s}
+.heart{position:absolute;color:#FF6F9C;font-size:28px;pointer-events:none;animation:kHeart 1.5s ease-out forwards}
+@keyframes kHeart{0%{opacity:0;transform:translateY(0) scale(.6)}20%{opacity:1}100%{opacity:0;transform:translateY(-70px) scale(1.2)}}
+@media (prefers-reduced-motion:reduce){.a-tail,.a-head,.a-eye,.rbody{animation:none!important}}
+/* учебник */
+.mpart{font-size:19px;margin:10px 0 2px;color:var(--soft)}
+.mstars{display:inline-flex;gap:2px;font-size:18px;line-height:1}.mstars i{font-style:normal;color:#E4DDEE}.mstars i.on{color:#FFC233}
+.mcard{display:flex;flex-direction:column;gap:14px;padding:18px}
+.mq{font-size:24px;line-height:1.4;text-align:center}
+.mq b{font-family:var(--display);font-size:30px;white-space:nowrap}
+.mpic{width:100%;max-width:420px;height:auto;margin:0 auto;display:block}
+.mcol{font-family:"Courier New",monospace;font-size:34px;font-weight:700;line-height:1.15;margin:0 auto;background:#FFFBEA;padding:10px 18px;border-radius:14px;letter-spacing:.12em}
+.mopts{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}.mopt{min-width:110px;font-size:24px}.mopt.dead{opacity:.35}
+.mdots{display:flex;gap:6px;justify-content:center}.mdots i{width:14px;height:14px;border-radius:50%;background:#E4DDEE}.mdots i.done{background:var(--mint)}.mdots i.cur{background:var(--pink)}
+.msol{display:inline-block;margin-top:6px;font-family:var(--display)}
+
+</style></head><body>
 <title>Котики-математики</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -170,6 +207,43 @@ input.name{width:100%;font:inherit;font-size:26px;font-weight:800;padding:12px 1
 .pop{animation:pop .35s ease-out}
 @keyframes pop{0%{transform:scale(.92);opacity:.4}100%{transform:none;opacity:1}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* живые котики */
+:is(.room,svg.cat,.catpick svg,.ava svg) .a-tail{transform-origin:138px 196px;animation:kTail 2.8s ease-in-out infinite}
+@keyframes kTail{0%,100%{transform:rotate(0)}30%{transform:rotate(-10deg)}60%{transform:rotate(4deg)}}
+:is(.room,svg.cat,.catpick svg,.ava svg) .a-head{transform-origin:100px 150px;animation:kHead 8s ease-in-out infinite}
+@keyframes kHead{0%,55%,100%{transform:rotate(0)}65%{transform:rotate(-6deg)}78%{transform:rotate(5deg)}88%{transform:rotate(0)}}
+:is(.room,svg.cat,.catpick svg,.ava svg) .a-eye{transform-origin:100px 88px;animation:kBlink 4.6s infinite}
+@keyframes kBlink{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.08)}}
+.rpet{cursor:pointer}
+.rpet .zz{opacity:0}
+.rpet.sleep .zz{animation:kZz 2.4s ease-in-out infinite}
+@keyframes kZz{0%{opacity:0;transform:translate(0,0)}30%{opacity:1}100%{opacity:0;transform:translate(14px,-22px)}}
+.rpet.sleep .a-tail,.rpet.sleep .a-head{animation-duration:9s}
+.rpet.sleep .rbody{animation:kBreath 3s ease-in-out infinite;transform-origin:100px 210px}
+@keyframes kBreath{0%,100%{transform:scale(1,1)}50%{transform:scale(1.02,.98)}}
+.rflip{transition:transform .3s}.rflip.left{transform:scaleX(-1)}
+.rpet.walking .rbody{animation:kWalk .45s ease-in-out infinite;transform-origin:100px 210px}
+@keyframes kWalk{0%,100%{transform:translateY(0) rotate(0)}25%{transform:translateY(-4px) rotate(-2deg)}75%{transform:translateY(-4px) rotate(2deg)}}
+.rpet.play .rbody{animation:kPlay .6s ease-in-out infinite;transform-origin:100px 210px}
+@keyframes kPlay{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+.rpet.eat .a-head{animation:kEat .8s ease-in-out infinite}
+@keyframes kEat{0%,100%{transform:rotate(0) translateY(0)}50%{transform:rotate(4deg) translateY(8px)}}
+.rpet.hid{opacity:.18;transition:opacity 1s}
+.heart{position:absolute;color:#FF6F9C;font-size:28px;pointer-events:none;animation:kHeart 1.5s ease-out forwards}
+@keyframes kHeart{0%{opacity:0;transform:translateY(0) scale(.6)}20%{opacity:1}100%{opacity:0;transform:translateY(-70px) scale(1.2)}}
+@media (prefers-reduced-motion:reduce){.a-tail,.a-head,.a-eye,.rbody{animation:none!important}}
+/* учебник */
+.mpart{font-size:19px;margin:10px 0 2px;color:var(--soft)}
+.mstars{display:inline-flex;gap:2px;font-size:18px;line-height:1}.mstars i{font-style:normal;color:#E4DDEE}.mstars i.on{color:#FFC233}
+.mcard{display:flex;flex-direction:column;gap:14px;padding:18px}
+.mq{font-size:24px;line-height:1.4;text-align:center}
+.mq b{font-family:var(--display);font-size:30px;white-space:nowrap}
+.mpic{width:100%;max-width:420px;height:auto;margin:0 auto;display:block}
+.mcol{font-family:"Courier New",monospace;font-size:34px;font-weight:700;line-height:1.15;margin:0 auto;background:#FFFBEA;padding:10px 18px;border-radius:14px;letter-spacing:.12em}
+.mopts{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}.mopt{min-width:110px;font-size:24px}.mopt.dead{opacity:.35}
+.mdots{display:flex;gap:6px;justify-content:center}.mdots i{width:14px;height:14px;border-radius:50%;background:#E4DDEE}.mdots i.done{background:var(--mint)}.mdots i.cur{background:var(--pink)}
+.msol{display:inline-block;margin-top:6px;font-family:var(--display)}
+
 </style>
 
 <div class="wrap" id="app"></div>
@@ -273,7 +347,7 @@ function ensureDefs(){
   d+=`<pattern id="pWall" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M9,11 c-2,-3 -6,0 0,4 c6,-4 2,-7 0,-4z" fill="#F7C6D8"/><circle cx="26" cy="26" r="2.4" fill="#E2D6FA"/><circle cx="26" cy="9" r="1.2" fill="#CDEBDF"/></pattern>`;
   d+=`<pattern id="pRug" width="22" height="22" patternUnits="userSpaceOnUse"><rect width="22" height="22" fill="#FFD9E4"/><g fill="#FFFFFF" opacity=".95"><ellipse cx="11" cy="13" rx="3.4" ry="2.8"/><circle cx="7" cy="8.5" r="1.4"/><circle cx="10" cy="7" r="1.4"/><circle cx="13" cy="7" r="1.4"/><circle cx="16" cy="8.5" r="1.4"/></g></pattern>`;
   d+=`<clipPath id="clipH"><path d="${HEAD}"/></clipPath><clipPath id="clipB"><path d="${BODY}"/></clipPath>`;
-  d+=EXTRA_DEFS();
+  d+=EXTRA_DEFS()+PET_DEFS();
   const el=document.createElementNS('http://www.w3.org/2000/svg','svg');
   el.setAttribute('id','kdefs');el.setAttribute('aria-hidden','true');el.setAttribute('width','0');el.setAttribute('height','0');
   el.setAttribute('style','position:absolute;width:0;height:0;overflow:hidden');
@@ -287,11 +361,12 @@ function catInner(t,o){
   const wh=c.wh||L;
   let s=`<ellipse cx="100" cy="211" rx="68" ry="8" fill="${LINE}" opacity=".13"/>`;
   /* хвост */
-  s+=`<path d="${TAIL}" fill="none" stroke="${L}" stroke-width="28" stroke-linecap="round"/><path d="${TAIL}" fill="none" stroke="${pts?c.dark:c.fur}" stroke-width="21.5" stroke-linecap="round"/>`;
+  s+='<g class="a-tail">';s+=`<path d="${TAIL}" fill="none" stroke="${L}" stroke-width="28" stroke-linecap="round"/><path d="${TAIL}" fill="none" stroke="${c.tail||(pts?c.dark:c.fur)}" stroke-width="21.5" stroke-linecap="round"/>`;
   s+=`<path d="M160,200 l3,-9 M176,190 l6,-6 M186,172 l8,-2 M189,152 l8,1 M184,134 l7,4" stroke="${L}" stroke-width="2.2" stroke-linecap="round" opacity=".55"/>`;
   s+=`<path d="M141,193 C176,193 184,160 171,130" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity=".35"/>`;
   if(c.pat==='tabby')s+=`<path d="M164,184 l7,8 M178,166 l9,3 M182,146 l9,-1 M177,128 l8,-4" stroke="${c.dark}" stroke-width="5.5" stroke-linecap="round"/>`;
   if(c.pat==='calico')s+=`<path d="M176,140 C182,132 178,126 172,124" fill="none" stroke="${c.dark2}" stroke-width="13" stroke-linecap="round"/>`;
+  s+='</g>';
   /* задние лапки */
   s+=`<ellipse cx="56" cy="199" rx="17" ry="10.5" fill="${paw}" stroke="${L}" stroke-width="${sw}"/><ellipse cx="144" cy="199" rx="17" ry="10.5" fill="${paw}" stroke="${L}" stroke-width="${sw}"/>`;
   /* тело */
@@ -312,6 +387,7 @@ function catInner(t,o){
   if(wear.neck==='scarf')s+=`<path d="M45,121 Q100,150 155,121 L158,141 Q100,171 42,141 Z" fill="url(#pScarf)" stroke="${L}" stroke-width="2.6" stroke-linejoin="round"/><path d="M48,136 Q100,163 152,136" fill="none" stroke="#E46F95" stroke-width="2" opacity=".5"/><path d="M114,147 L133,190 L117,195 L102,151 Z" fill="url(#pScarf)" stroke="${L}" stroke-width="2.6" stroke-linejoin="round"/><path d="M118,195 l-1,8 M123,194 l0,8 M128,192 l1,8 M132,190 l2,7" stroke="#FF8FB1" stroke-width="3" stroke-linecap="round"/><path d="M106,150 l9,-4" stroke="${L}" stroke-width="2" opacity=".4"/>`;
   if(wear.neck==='bell')s+=`<path d="M49,125 Q100,152 151,125 L151,137 Q100,164 49,137 Z" fill="url(#gMint)" stroke="${L}" stroke-width="2.6"/><g fill="#fff" opacity=".9"><circle cx="66" cy="136" r="1.8"/><circle cx="82" cy="142" r="1.8"/><circle cx="118" cy="142" r="1.8"/><circle cx="134" cy="136" r="1.8"/></g><circle cx="100" cy="148" r="3.2" fill="none" stroke="${L}" stroke-width="2"/><circle cx="100" cy="158" r="10.5" fill="url(#gGoldR)" stroke="${L}" stroke-width="2.6"/><path d="M92,160 h16" stroke="${L}" stroke-width="2.2" stroke-linecap="round"/><circle cx="100" cy="164" r="2" fill="${L}"/><ellipse cx="96" cy="154" rx="3" ry="2" fill="#fff" opacity=".85"/>`;
   if(WEAR_D[wear.neck])s+=WEAR_D[wear.neck](L);
+  s+='<g class="a-head">';
   /* ушки */
   s+=`<path d="M48,76 L45,18 Q47,9 56,14 L96,40 Z" fill="${earL}" stroke="${L}" stroke-width="${sw}" stroke-linejoin="round"/><path d="M152,76 L155,18 Q153,9 144,14 L104,40 Z" fill="${earR}" stroke="${L}" stroke-width="${sw}" stroke-linejoin="round"/>`;
   s+=`<path d="M56,60 L54,26 Q55,22 59,24 L82,42 Z" fill="url(#ce-${t})"/><path d="M144,60 L146,26 Q145,22 141,24 L118,42 Z" fill="url(#ce-${t})"/>`;
@@ -327,26 +403,30 @@ function catInner(t,o){
   /* мордочка */
   if(!pts)s+=`<ellipse cx="89" cy="111" rx="15" ry="11" fill="${c.belly}" opacity=".92"/><ellipse cx="111" cy="111" rx="15" ry="11" fill="${c.belly}" opacity=".92"/>`;
   s+=`<ellipse cx="57" cy="108" rx="13" ry="8" fill="url(#blush)"/><ellipse cx="143" cy="108" rx="13" ry="8" fill="url(#blush)"/>`;
-  if(mood==='happy'){
+  if(mood==='sleep'){
+    [76,124].forEach(x=>{s+=`<path d="M${x-13},88 Q${x},99 ${x+13},88" fill="none" stroke="#2E2639" stroke-width="4.2" stroke-linecap="round"/>`;});
+  }else if(mood==='happy'){
     [76,124].forEach(x=>{s+=`<path d="M${x-13},91 Q${x},74 ${x+13},91" fill="none" stroke="#2E2639" stroke-width="4.6" stroke-linecap="round"/>`;});
     s+=`<path d="M60,74 l-3,-4 M140,74 l3,-4" stroke="#2E2639" stroke-width="2.4" stroke-linecap="round"/>`;
   }else{
-    [76,124].forEach((x,i)=>{const out=i?1:-1;
+    s+='<g class="a-eye">';[76,124].forEach((x,i)=>{const out=i?1:-1;
       s+=`<ellipse cx="${x}" cy="88" rx="14.5" ry="16.5" fill="url(#ci-${t})" stroke="#2E2639" stroke-width="2.4"/>`;
       s+=`<ellipse cx="${x}" cy="90" rx="8.6" ry="12" fill="#2E2639"/>`;
       s+=`<ellipse cx="${x+5}" cy="80.5" rx="5.4" ry="5.8" fill="#fff"/><circle cx="${x-4.5}" cy="96" r="2.5" fill="#fff" opacity=".92"/><circle cx="${x+7}" cy="93" r="1.3" fill="#fff" opacity=".8"/>`;
       s+=`<path d="M${x-14.5},84 Q${x-12},70 ${x},71.5 Q${x+12},70 ${x+14.5},84" fill="none" stroke="#2E2639" stroke-width="3.4" stroke-linecap="round"/>`;
-      s+=`<path d="M${x+out*13.5},79 l${out*5},-4.5 M${x+out*14.5},84 l${out*6},-2" stroke="#2E2639" stroke-width="2.2" stroke-linecap="round"/>`;});
+      s+=`<path d="M${x+out*13.5},79 l${out*5},-4.5 M${x+out*14.5},84 l${out*6},-2" stroke="#2E2639" stroke-width="2.2" stroke-linecap="round"/>`;});s+='</g>';
   }
   s+=`<path d="M92.5,104 Q100,99.5 107.5,104 Q104.5,111 100,112 Q95.5,111 92.5,104 Z" fill="#F98FAD" stroke="${L}" stroke-width="1.6" stroke-linejoin="round"/><ellipse cx="97.5" cy="104" rx="2.6" ry="1.4" fill="#fff" opacity=".85"/>`;
   s+=mood==='happy'?`<path d="M89,115 Q100,133 111,115 Q100,119 89,115 Z" fill="#E9667F" stroke="${L}" stroke-width="2.2" stroke-linejoin="round"/><path d="M95,122.5 Q100,129 105,122.5 Q100,120 95,122.5Z" fill="#FFA3B6"/>`
                   :`<path d="M100,112 q0,7 -7,7 q-4,0 -6,-3 M100,112 q0,7 7,7 q4,0 6,-3" stroke="${L}" stroke-width="2.3" fill="none" stroke-linecap="round"/>`;
   s+=`<g stroke="${wh}" stroke-width="1.8" stroke-linecap="round" opacity=".5"><path d="M64,105 L31,98 M64,110 L30,112 M66,115 L36,124 M136,105 L169,98 M136,110 L170,112 M134,115 L164,124"/></g>`;
+  if(t==='unicorn')s+=UNI_D(L);
   /* шапочки */
   if(wear.head==='beanie')s+=`<path d="M32,64 Q28,0 100,2 Q172,0 168,64 Z" fill="url(#gBlue)" stroke="${L}" stroke-width="2.8" stroke-linejoin="round"/><g stroke="#FFFFFF" stroke-width="2.4" fill="none" opacity=".75" stroke-linecap="round"><path d="M60,58 Q58,30 72,12"/><path d="M80,56 Q80,26 88,6"/><path d="M100,56 V4"/><path d="M120,56 Q120,26 112,6"/><path d="M140,58 Q142,30 128,12"/></g><g fill="#FFFFFF" opacity=".9"><path d="M70,34 l3,4 l3,-4"/><path d="M98,26 l3,4 l3,-4"/><path d="M126,34 l3,4 l3,-4"/></g><path d="M31,50 Q100,34 169,50 L168,70 Q100,54 32,70 Z" fill="url(#gBlue2)" stroke="${L}" stroke-width="2.8" stroke-linejoin="round"/><path d="M44,64 l4,-12 M58,61 l4,-12 M72,59 l4,-12 M86,58 l4,-12 M100,57 l4,-12 M114,58 l4,-12 M128,59 l4,-12 M142,61 l4,-12 M156,64 l4,-12" stroke="#FFFFFF" stroke-width="2" opacity=".55" stroke-linecap="round"/><path d="M100,-12 l5,5 l7,-2 l1,7 l6,4 l-4,6 l3,7 l-7,2 l-2,7 l-7,-3 l-6,4 l-3,-7 l-7,-1 l2,-7 l-5,-5 l6,-4 l0,-7 l7,0 Z" fill="#FFFFFF" stroke="${L}" stroke-width="2.4" stroke-linejoin="round"/><circle cx="96" cy="-2" r="3.5" fill="#E8F2FF"/>`;
   if(wear.head==='bow')s+=`<g transform="translate(142,40) rotate(20)"><path d="M-3,4 L-12,28 L-5,25 L-1,31 L1,6 Z" fill="url(#gBow)" stroke="${L}" stroke-width="2.2" stroke-linejoin="round"/><path d="M3,4 L13,27 L6,25 L3,31 L-1,6 Z" fill="url(#gBow)" stroke="${L}" stroke-width="2.2" stroke-linejoin="round"/><path d="M0,0 C-10,-19 -30,-12 -26,4 C-22,17 -7,9 0,0Z" fill="url(#gBow)" stroke="${L}" stroke-width="2.6" stroke-linejoin="round"/><path d="M0,0 C10,-19 30,-12 26,4 C22,17 7,9 0,0Z" fill="url(#gBow)" stroke="${L}" stroke-width="2.6" stroke-linejoin="round"/><path d="M-4,-1 C-10,-6 -16,-6 -19,-2 M4,-1 C10,-6 16,-6 19,-2" fill="none" stroke="#E46F95" stroke-width="1.8" stroke-linecap="round"/><g fill="#fff" opacity=".9"><circle cx="-16" cy="4" r="1.8"/><circle cx="-10" cy="-6" r="1.5"/><circle cx="16" cy="4" r="1.8"/><circle cx="11" cy="-7" r="1.5"/></g><path d="M-21,-6 Q-17,-11 -11,-10" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" opacity=".95"/><ellipse rx="6.5" ry="7" fill="#FF6F9C" stroke="${L}" stroke-width="2.4"/><ellipse cx="-1.8" cy="-2.2" rx="2" ry="1.4" fill="#fff" opacity=".85"/></g>`;
   if(wear.head==='crown')s+=`<path d="M70,44 L66,10 L86,26 L100,2 L114,26 L134,10 L130,44 Z" fill="url(#gGold)" stroke="${L}" stroke-width="2.6" stroke-linejoin="round"/><path d="M70,36 H130" stroke="#E9A132" stroke-width="2" opacity=".7"/><circle cx="66" cy="10" r="3.6" fill="#FFF0A8" stroke="${L}" stroke-width="1.8"/><circle cx="100" cy="2" r="3.6" fill="#FFF0A8" stroke="${L}" stroke-width="1.8"/><circle cx="134" cy="10" r="3.6" fill="#FFF0A8" stroke="${L}" stroke-width="1.8"/><ellipse cx="100" cy="31" rx="5" ry="6" fill="#FF8FB1" stroke="${L}" stroke-width="1.8"/><circle cx="84" cy="34" r="3.8" fill="#9CC9FF" stroke="${L}" stroke-width="1.6"/><circle cx="116" cy="34" r="3.8" fill="#8FD9C4" stroke="${L}" stroke-width="1.6"/><g fill="#fff"><circle cx="98.5" cy="29" r="1.6"/><circle cx="83" cy="33" r="1.1"/><circle cx="115" cy="33" r="1.1"/></g><path d="M76,30 L78,16" stroke="#fff" stroke-width="2.6" stroke-linecap="round" opacity=".8"/><path d="M146,8 l2,5 l5,2 l-5,2 l-2,5 l-2,-5 l-5,-2 l5,-2 Z" fill="#FFD45E"/>`;
   if(WEAR_D[wear.head])s+=WEAR_D[wear.head](L);
+  s+='</g>';
   return s;
 }
 const catSVG=(t,o,cls)=>`<svg class="${cls||''}" viewBox="0 -14 200 234" role="img" aria-label="котик">${catInner(t,o)}</svg>`;
@@ -451,11 +531,11 @@ const IT_ORDER=['bow','cherry','party','beanie','bunny','wreath','sunhat','phone
   'box','cactus','plant','sunflower','scratch','lamp','aquarium','cattree',
   'rug','rug-fish','rug-rainbow'];
 const TABS=[{id:'wear',n:'Одежда',c:['head','neck']},{id:'toy',n:'Игрушки',c:['toy']},{id:'home',n:'Лежанки и миски',c:['bed','bowl']},{id:'decor',n:'Для комнаты',c:['wall','floor','rug']}];
-function itemIcon(id){const it=IT[id];if(it.c==='head'||it.c==='neck'){const w={};w[it.c]=id;return `<svg class="ic" viewBox="0 -14 200 234" aria-hidden="true">${catInner(S.cat||'ginger',{wear:w})}</svg>`;}return `<svg class="ic" viewBox="0 0 100 100" aria-hidden="true">${it.d()}</svg>`;}
-function isOn(id){const it=IT[id];if(it.c==='head'||it.c==='neck')return S.wear[it.c]===id;if(it.c==='bed')return S.bed===id;if(it.c==='bowl')return S.bowl===id;return !!S.on[id];}
+function itemIcon(id){const it=IT[id];if(it.c==='pet')return `<svg class="ic" viewBox="0 -24 200 244" aria-hidden="true">${catInner('unicorn',{mood:'happy'})}</svg>`;if(it.c==='head'||it.c==='neck'){const w={};w[it.c]=id;return `<svg class="ic" viewBox="0 -14 200 234" aria-hidden="true">${catInner(S.cat||'ginger',{wear:w})}</svg>`;}return `<svg class="ic" viewBox="0 0 100 100" aria-hidden="true">${it.d()}</svg>`;}
+function isOn(id){const it=IT[id];if(it.c==='pet')return S.pet2===id;if(it.c==='head'||it.c==='neck')return S.wear[it.c]===id;if(it.c==='bed')return S.bed===id;if(it.c==='bowl')return S.bowl===id;return !!S.on[id];}
 const GR={toy:3,wall:3,floor:3,rug:1};
 function onIn(c){return Object.keys(S.on).filter(k=>S.on[k]&&IT[k]&&IT[k].c===c).sort((a,b)=>(+S.on[a]||0)-(+S.on[b]||0));}
-function toggle(id){const it=IT[id];const on=isOn(id);if(it.c==='head'||it.c==='neck')S.wear[it.c]=on?null:id;else if(it.c==='bed')S.bed=on?null:id;else if(it.c==='bowl')S.bowl=on?null:id;else if(on)delete S.on[id];else{const g=onIn(it.c);while(g.length>=GR[it.c])delete S.on[g.shift()];S.onSeq=(S.onSeq||0)+1;S.on[id]=S.onSeq;}save();}
+function toggle(id){const it=IT[id];const on=isOn(id);if(it.c==='pet'){S.pet2=on?null:id;save();return;}if(it.c==='head'||it.c==='neck')S.wear[it.c]=on?null:id;else if(it.c==='bed')S.bed=on?null:id;else if(it.c==='bowl')S.bowl=on?null:id;else if(on)delete S.on[id];else{const g=onIn(it.c);while(g.length>=GR[it.c])delete S.on[g.shift()];S.onSeq=(S.onSeq||0)+1;S.on[id]=S.onSeq;}save();}
 
 function roomSVG(mood){
   const put=(id,x,y,s)=>`<g transform="translate(${x},${y}) scale(${s})">${IT[id].d()}</g>`;
@@ -473,7 +553,7 @@ function roomSVG(mood){
   onIn('rug').slice(0,1).forEach(id=>{s+=`<g transform="translate(108,224) scale(1.84,.92)">${IT[id].d()}</g>`;});
   s+=place('floor');
   if(S.bed)s+=put(S.bed,12,190,1.04);
-  s+=`<g transform="translate(140,152) scale(.6)">${catInner(S.cat||'ginger',{wear:S.wear,mood:mood})}</g>`;
+  s+=petsRoom(mood);
   if(S.bowl)s+=put(S.bowl,286,236,.56);
   s+=place('toy');
   return s+`</svg>`;
@@ -835,13 +915,13 @@ const app=document.getElementById('app'),layer=document.getElementById('layer');
 let screen='home',T=null,P=null,shopTab='wear';
 function topbar(title,back){return `<div class="top">${back?`<button class="btn small" data-act="home" aria-label="Домой">← Домой</button>`:''}<div class="grow"><h1>${esc(title)}</h1></div><span class="pill" aria-label="рыбок">${FISH}<span id="fishN">${S.fish}</span></span></div>`;}
 function go(s){screen=s;render();window.scrollTo(0,0);}
-function render(){ensureDefs();if(!S.cat){renderSetup();return;}if(screen==='table')renderTable();else if(screen==='play')renderPlay();else if(screen==='shop')renderShop();else renderHome();}
+function render(){ensureDefs();if(!S.cat){renderSetup();return;}if(screen==='moro')renderMoro();else if(screen==='mplay'&&MP)mRender();else if(screen==='table')renderTable();else if(screen==='play')renderPlay();else if(screen==='shop')renderShop();else renderHome();}
 
 let setupCat='ginger';
 function renderSetup(){
   app.innerHTML=`<div class="top"><div class="grow"><h1>Котики-математики</h1></div><button class="btn small" data-act="parents">Для взрослых</button></div>
   <div class="card pop"><h2 style="font-size:26px">Привет! Выбери себе котика</h2><p class="muted" style="margin:6px 0 0">Он будет помогать решать задачки, а за каждую решённую задачу получит рыбки.</p></div>
-  <div class="grid cats">${Object.keys(CATS).map(k=>`<button class="catpick ${k===setupCat?'on':''}" data-cat="${k}" aria-pressed="${k===setupCat}">${catSVG(k,{mood:k===setupCat?'happy':'normal'})}<span>${CATS[k].label}</span></button>`).join('')}</div>
+  <div class="grid cats">${Object.keys(CATS).filter(k=>k!=='unicorn').map(k=>`<button class="catpick ${k===setupCat?'on':''}" data-cat="${k}" aria-pressed="${k===setupCat}">${catSVG(k,{mood:k===setupCat?'happy':'normal'})}<span>${CATS[k].label}</span></button>`).join('')}</div>
   <div class="card grid"><label for="catname"><h2 style="font-size:22px">Как зовут котика?</h2></label>
   <input id="catname" class="name" maxlength="16" placeholder="Например, Мурзик" value="${esc(S.name||'')}" autocomplete="off">
   <div class="row">${['Мурзик','Пушинка','Ириска','Тучка','Снежок','Персик'].map(n=>`<button class="chip" data-nm="${n}">${n}</button>`).join('')}</div>
@@ -850,19 +930,19 @@ function renderSetup(){
 function renderHome(){
   const nm=S.name||'Котик';
   app.innerHTML=topbar(nm,false)+`<div class="roombox pop">${roomSVG('normal')}</div>
-  <div class="row"><button class="btn sun" data-act="shop">Комната и магазин</button><button class="btn sky" data-act="table">Таблица умножения</button><button class="btn small" data-act="parents">Для взрослых</button></div>
-  <h2 style="font-size:24px;margin-top:6px">Выбери уровень</h2>
+  <div class="row"><button class="btn main" data-mact="moro">Учебник: все темы</button><button class="btn sun" data-act="shop">Комната и магазин</button><button class="btn sky" data-act="table">Таблица умножения</button><button class="btn small" data-act="parents">Для взрослых</button></div>
+  <h2 style="font-size:24px;margin-top:6px">Задачи шаг за шагом</h2>
   <div class="grid levels">${Array.from({length:NLV},(_,i)=>i+1).map(l=>{const lock=l>S.unlocked;const st=S.streak[l]||0;return `<button class="lvl ${l===S.level?'cur':''} ${lock?'locked':''}" data-lvl="${l}" ${lock?'aria-disabled="true"':''}><span class="num">${lock?`<svg viewBox="0 0 24 24" width="24" height="24" aria-label="закрыто"><rect x="5" y="11" width="14" height="10" rx="3" fill="${LINE}"/><path d="M8,11 V8 a4,4 0 0 1 8,0 V11" fill="none" stroke="${LINE}" stroke-width="2.5"/></svg>`:l}</span><span style="min-width:0"><b>${LV[l].t}</b><small>${lock?'Откроется, когда пройдёшь уровень '+(l-1):LV[l].ex}</small>${lock?'':`<span class="dots" aria-label="верных подряд: ${Math.min(st,GOAL)} из ${GOAL}">${Array.from({length:GOAL},(_,i)=>`<i class="${i<Math.min(st,GOAL)?'on':''}"></i>`).join('')}</span>`}</span></button>`;}).join('')}</div>
   <p class="muted" style="font-size:16px;margin:0">Решено задач: ${S.total}. Кружочки — сколько задач подряд решено без ошибок в счёте. ${GOAL} кружочка — и открывается следующий уровень.</p>`;
 }
 function renderShop(){
   const tab=TABS.find(t=>t.id===shopTab)||TABS[0];
   app.innerHTML=topbar('Комната и магазин',true)+`<div class="roombox">${roomSVG('happy')}</div>
-  <p class="muted" style="margin:0;font-size:17px">Покупай вещи за рыбки. Нажми «Надеть» или «Поставить» — и вещь появится у котика. На стене, на полу и для игрушек по 3 места: новая вещь заменит самую давнюю.</p>
+  <p class="muted" style="margin:0;font-size:17px">Покупай вещи за рыбки. Нажми «Надеть» или «Поставить» — и вещь появится у котика. На стене, на полу и для игрушек по 3 места: новая вещь заменит самую давнюю. Самые красивые вещи открываются, когда проходишь темы учебника и уровни задач. Нажми на котика — он замурлычет.</p>
   <div class="tabs" role="tablist">${TABS.map(t=>`<button class="tab ${t.id===tab.id?'on':''}" data-tab="${t.id}" role="tab" aria-selected="${t.id===tab.id}">${t.n}</button>`).join('')}</div>
   <div class="grid shopgrid">${IT_ORDER.filter(id=>tab.c.includes(IT[id].c)).map(id=>{const it=IT[id],own=S.owned.includes(id),on=isOn(id),wear=it.c==='head'||it.c==='neck';
     let b;if(own)b=`<button class="btn ${on?'':'mint'}" data-tog="${id}">${on?(wear?'Снять':'Убрать'):(wear?'Надеть':'Поставить')}</button>`;
-    else if(S.fish>=it.p)b=`<button class="btn main" data-buy="${id}">Купить</button>`;else b=`<button class="btn" disabled>Ещё ${it.p-S.fish} ${pw(it.p-S.fish,'fish')}</button>`;
+    else if(it.req&&mProg()<it.req)b=`<button class="btn" disabled>Ещё ${it.req-mProg()} ${plural(it.req-mProg(),['тема','темы','тем'])}</button>`;else if(S.fish>=it.p)b=`<button class="btn main" data-buy="${id}">Купить</button>`;else b=`<button class="btn" disabled>Ещё ${it.p-S.fish} ${pw(it.p-S.fish,'fish')}</button>`;
     return `<div class="item ${on?'on':''}">${itemIcon(id)}<div class="nm">${it.n}</div>${own?`<span class="muted" style="font-size:15px">${on?'Уже у котика':'Есть'}</span>`:`<span class="pill" style="box-shadow:none;background:var(--sky2)">${FISH}${it.p}</span>`}${b}</div>`;}).join('')}</div>`;
 }
 
@@ -968,7 +1048,7 @@ function submitCalc(){
 }
 const PRAISE=['Ты разобралась с задачей шаг за шагом — так и решают настоящие математики!','Числа найдены, вопрос найден, схема нарисована. Вот это работа!','Ты проверила ответ — значит, точно знаешь, что он верный.','Схема помогла увидеть задачу. Отличный ход!','Задача решена! Мозг стал чуточку сильнее.'];
 function finish(){
-  P.phase='done';const clean=P.calcMistakes===0;const lv=T.level;const gain=3+(P.mistakes===0?2:0);
+  P.phase='done';const clean=P.calcMistakes===0;const lv=T.level;const gain=4+lv+(P.mistakes===0?3:0);
   S.fish+=gain;S.total++;S.solved[lv]=(S.solved[lv]||0)+1;S.streak[lv]=clean?(S.streak[lv]||0)+1:Math.max(0,(S.streak[lv]||0)-1);
   let unlocked=false;if(S.streak[lv]>=GOAL&&lv===S.unlocked&&lv<NLV){S.unlocked++;unlocked=true;}save();
   renderPlay();chime();confetti();
@@ -984,14 +1064,15 @@ function parents(){
   <h2>Для взрослых</h2>
   <p>Игра для 3 класса (учебник М. И. Моро «Школа России», 1-е полугодие: числа до 100, табличное умножение и деление). Она учит не считать быстрее, а понимать задачу. Каждая задача решается в шесть шагов: понять текст (про кого задача и как пересказать её своими словами), найти числа (что известно), выбрать вопрос (что найти), выбрать схему, выбрать действие и посчитать, проверить ответ обратным действием.</p>
   <p>Первый шаг сделан для детей, которые читают бегло, но не понимают прочитанного: пока ребёнок не ответил, про кого задача и что в ней спрашивают, считать игра не даёт. Слова-подсказки («по», «каждый», «остальные», «осталось», «таких же», «поровну», «на … больше», «в … раз») подчёркнуты волной и объяснены в блокноте. Записи такие же, как в учебнике: краткая запись, схема, таблица «Цена · Количество · Стоимость», решение по действиям, «Ответ:», «ост.».</p>
-  <ul><li>Уровни идут в порядке учебника: 1 — разминка, сложение и вычитание, «на сколько больше»; 2 — умножение и деление в задачах («по …», «поровну»); 3 — цена, количество, стоимость; 4 — «в несколько раз» и «во сколько раз»; 5 — сначала цена одного (задачи на нахождение четвёртого пропорционального, как «8 карандашей стоят 72 р.»); 6 — задачи в 2–3 действия (как про стулья); 7 — доли (половина, треть, четверть); 8 — деление с остатком (по учебнику это 3-я четверть).</li>
+  <p><b>Учебник</b> — все темы 3 класса по порядку, как в учебнике Моро (части 1 и 2): от повторения сложения и уравнений через таблицу умножения, площадь, доли, внетабличное умножение и деление с остатком до чисел до 1000, римских цифр и письменных вычислений. В теме 8 заданий; тема пройдена, если 6 решены с первого раза. Задачи свои, про котиков. Самые дорогие вещи и котик-единорожка открываются по мере прохождения тем.</p>
+  <ul><li>Задачи шаг за шагом: 1 — разминка, сложение и вычитание, «на сколько больше»; 2 — умножение и деление в задачах («по …», «поровну»); 3 — цена, количество, стоимость; 4 — «в несколько раз» и «во сколько раз»; 5 — сначала цена одного (задачи на нахождение четвёртого пропорционального, как «8 карандашей стоят 72 р.»); 6 — задачи в 2–3 действия (как про стулья); 7 — доли (половина, треть, четверть); 8 — деление с остатком (по учебнику это 3-я четверть).</li>
   <li>«Таблица умножения» — отдельная тренировка: 10 примеров, без таймера, рыбка за каждый верный ответ. Примеры, в которых были ошибки, игра даёт чаще, пока они не пойдут легко.${tmHardHTML()}</li>
   <li>10–15 минут в день достаточно. Лучше 3 задачи с удовольствием, чем 10 через слёзы. Первые дни сидите рядом и просите пересказать задачу и показать на схеме, где «?».</li>
-  <li>Подсказки идут ступеньками: сначала вопрос, потом рисунок, потом половина решения. Пользоваться ими можно и нужно — рыбки за это не отнимаются. Ошибка никогда не наказывается: за задачу без ошибок 5 рыбок, с ошибками 3.</li>
+  <li>Подсказки идут ступеньками: сначала вопрос, потом рисунок, потом половина решения. Пользоваться ими можно и нужно — рыбки за это не отнимаются. Ошибка никогда не наказывается: за задачу без ошибок рыбок больше. Чем выше уровень, тем больше рыбок.</li>
   <li>Новый уровень открывается после ${GOAL} задач подряд, посчитанных без ошибок. Ошибка в счёте убирает один кружочек, а не все.</li>
   <li>Если в игру уже играли раньше, котик, рыбки и вещи сохранились, а открытые уровни перенесены на новую лестницу уровней.</li>
   <li>«Прочитай мне» использует голос браузера. Если русского голоса нет, прочитайте задачу вслух сами. Прогресс хранится только в этом браузере на этом устройстве.</li></ul>
-  <div class="row"><button class="btn sky small" data-act="unlockall">Открыть все уровни</button><button class="btn small" data-act="changecat">Сменить котика</button><button class="btn small" data-act="reset1">Начать заново</button></div>
+  <div class="row"><button class="btn sky small" data-act="unlockall">Открыть все уровни</button><button class="btn sky small" data-mact="munlock">Открыть все темы учебника</button><button class="btn small" data-act="changecat">Сменить котика</button><button class="btn small" data-act="reset1">Начать заново</button></div>
   <div id="resetBox" hidden class="hintbox">Стереть всё: котика, рыбки и уровни? <div class="row" style="margin-top:8px"><button class="btn small main" data-act="reset2">Да, стереть</button><button class="btn small" data-act="resetNo">Нет</button></div></div>
   <button class="btn main" data-act="close">Закрыть</button></div></div>`;
 }
@@ -1063,7 +1144,7 @@ document.addEventListener('click',e=>{
   if(d.tk!==undefined){tmKey(d.tk);return;}
   if(d.tmsel!==undefined){S.tm.pick=d.tmsel;save();tmStart();return;}
   if(d.tmdiv!==undefined){S.tm.div=!S.tm.div;save();tmStart();return;}
-  if(d.buy){const it=IT[d.buy];if(S.fish>=it.p&&!S.owned.includes(d.buy)){S.fish-=it.p;S.owned.push(d.buy);if(!isOn(d.buy))toggle(d.buy);save();chime();toast(`${it.n} — теперь у котика!`);}renderShop();return;}
+  if(d.buy){const it=IT[d.buy];if(S.fish>=it.p&&!(it.req&&mProg()<it.req)&&!S.owned.includes(d.buy)){S.fish-=it.p;S.owned.push(d.buy);if(!isOn(d.buy))toggle(d.buy);save();chime();toast(`${it.n} — теперь у котика!`);}renderShop();return;}
   if(d.tog){toggle(d.tog);renderShop();return;}
   if(d.rq!==undefined){onRQ(+d.rq);return;}
   if(d.num!==undefined){onNum(+d.num);return;}
@@ -1102,7 +1183,305 @@ document.addEventListener('keydown',e=>{
   if(screen!=='play'||!P||(P.phase!=='calc'&&P.phase!=='check')||layer.innerHTML)return;
   if(/^[0-9]$/.test(e.key)){onKey(e.key);e.preventDefault();}else if(e.key==='Backspace'){onKey('del');e.preventDefault();}else if(e.key==='Enter'){onKey('ok');e.preventDefault();}
 });
-window.__kotiki={renderModel,schemeMini,schemeLabel,GEN,LV,NLV,makeTask,evalExpr,plural,state:()=>S,task:()=>T,prog:()=>P,newTask,migrate,load,tm:()=>TM,tmStart,tmKey,tmPickQ:()=>tmPick()};
+/* ---------- «Учебник»: все темы 3 класса по порядку (М. И. Моро, «Школа России», части 1 и 2) ----------
+   Каждая тема — генератор заданий. Задачи свои, про котиков, по образцу типов заданий учебника (тексты не копируются). */
+const MC=[['Барсик','Барсика',0],['Мурка','Мурки',1],['Пушок','Пушка',0],['Снежка','Снежки',1],['Рыжик','Рыжика',0],['Соня','Сони',1],['Тиша','Тиши',0],['Маруся','Маруси',1],['Уголёк','Уголька',0],['Луна','Луны',1]];
+const mc=()=>pick(MC);const mc2=()=>{const a=shuffle(MC);return[a[0],a[1]];};
+const nf=(n,f)=>`${n} ${plural(n,f)}`;
+const one=n=>n%10===1&&n%100!==11;
+const FISHA=['рыбку','рыбки','рыбок'];
+const FF={fish:['рыбка','рыбки','рыбок'],mouse:['мышка','мышки','мышек'],ball:['мячик','мячика','мячиков'],yarn:['клубок','клубка','клубков'],kit:['котёнок','котёнка','котят'],bow:['бантик','бантика','бантиков'],bowl:['миска','миски','мисок'],box:['коробка','коробки','коробок'],can:['банка','банки','банок'],bag:['пакет','пакета','пакетов'],cat:['котик','котика','котиков'],shelf:['полка','полки','полок'],step:['ступенька','ступеньки','ступенек'],min:['минута','минуты','минут'],rub:['рубль','рубля','рублей'],kg:['кг','кг','кг'],day:['день','дня','дней']};
+const TOYS=[['мышка','мышки','мышек','мышку'],['мячик','мячика','мячиков','мячик'],['клубок','клубка','клубков','клубок'],['пёрышко','пёрышка','пёрышек','пёрышко'],['бантик','бантика','бантиков','бантик'],['колокольчик','колокольчика','колокольчиков','колокольчик']];
+const tw=(n,t)=>`${n} ${plural(n,t.slice(0,3))}`;
+const mExpr=e=>{const m=e.replace(/·/g,'*').replace(/−/g,'-').replace(/:/g,'/');if(!/^[\d\s+\-*/()]+$/.test(m))return NaN;return Function('return ('+m+')')();};
+const OPS='Сначала действия в скобках, потом умножение и деление (слева направо), потом сложение и вычитание (слева направо).';
+/* таблица умножения на заданные числа: умножение и связанное деление */
+function mTab(ns){const a=pick(ns),b=R(2,9),k=Math.random();
+  if(k<.45)return{q:`${a} · ${b} = ?`,a:a*b,hint:`${a} · ${b} — это ${a} взять ${RAZ(b)}. Можно идти от соседнего: ${a} · ${b-1} = ${a*(b-1)}, и ещё ${a}.`,sol:`${a} · ${b} = ${a*b}`};
+  if(k<.65)return{q:`${b} · ${a} = ?`,a:a*b,hint:`От перестановки множителей произведение не меняется: ${b} · ${a} = ${a} · ${b}.`,sol:`${b} · ${a} = ${a*b}`};
+  if(k<.9)return{q:`${a*b} : ${a} = ?`,a:b,hint:`Какое число умножить на ${a}, чтобы получилось ${a*b}? Вспомни: ${a} · ? = ${a*b}.`,sol:`${a*b} : ${a} = ${b}, потому что ${a} · ${b} = ${a*b}`};
+  const c=mc(),n=a*b;return{q:`${c[0]} разложил${c[2]?'а':''} ${nf(n,FISHA)} поровну в ${b} ${plural(b,['миску','миски','мисок'])}. Сколько рыбок в каждой миске?`,a:a,hint:`«Поровну» — значит делим: ${n} : ${b}.`,sol:`${n} : ${b} = ${a} (р.)`};}
+const MT=[
+/* ===== Часть 1. Сложение и вычитание ===== */
+{p:1,t:'Сложение и вычитание до 100',ex:'45 + 27, 80 − 36',g(){const k=Math.random();
+  if(k<.6){const plus=Math.random()<.5;let a,b;if(plus){a=R(12,68);b=R(11,99-a);}else{a=R(30,99);b=R(11,a-5);}const r=plus?a+b:a-b;
+    return{q:`${a} ${plus?'+':'−'} ${b} = ?`,a:r,hint:plus?`Сложи отдельно десятки и единицы: ${Math.floor(a/10)*10} + ${Math.floor(b/10)*10} и ${a%10} + ${b%10}.`:`Вычти сначала десятки, потом единицы: ${a} − ${Math.floor(b/10)*10} = ${a-Math.floor(b/10)*10}, потом − ${b%10}.`,sol:`${a} ${plus?'+':'−'} ${b} = ${r}`};}
+  const c=mc(),a=R(25,60),b=R(12,35);
+  if(k<.8)return{q:`У ${c[2]?'кошечки':'котика'} ${c[1]} ${one(a)?'была':'было'} ${nf(a,FF.fish)}. Хозяйка дала ещё ${b}. Сколько рыбок стало у ${c[1]}?`,a:a+b,hint:'Рыбок стало больше — значит, складываем.',sol:`${a} + ${b} = ${a+b} (р.)`};
+  return{q:`На полке лежало ${nf(a+b,FF.ball)}. Котята укатили ${b}. Сколько мячиков осталось на полке?`,a:a,hint:'Мячиков стало меньше — вычитаем.',sol:`${a+b} − ${b} = ${a} (м.)`};}},
+{p:1,t:'Уравнения',ex:'x + 18 = 52,  60 − x = 25',g(){const t=R(0,3),a=R(11,49),b=R(11,49);
+  if(t===0){const c=a+b;return{q:`Реши уравнение:<br><b>x + ${b} = ${c}</b>`,a:a,hint:'Чтобы найти неизвестное слагаемое, надо из суммы вычесть известное слагаемое.',sol:`x = ${c} − ${b},  x = ${a}`};}
+  if(t===1){const c=a+b;return{q:`Реши уравнение:<br><b>${a} + x = ${c}</b>`,a:b,hint:'Неизвестное слагаемое: из суммы вычти известное слагаемое.',sol:`x = ${c} − ${a},  x = ${b}`};}
+  if(t===2){return{q:`Реши уравнение:<br><b>x − ${b} = ${a}</b>`,a:a+b,hint:'Чтобы найти неизвестное уменьшаемое, надо к разности прибавить вычитаемое.',sol:`x = ${a} + ${b},  x = ${a+b}`};}
+  return{q:`Реши уравнение:<br><b>${a+b} − x = ${a}</b>`,a:b,hint:'Чтобы найти неизвестное вычитаемое, надо из уменьшаемого вычесть разность.',sol:`x = ${a+b} − ${a},  x = ${b}`};}},
+/* ===== Табличное умножение и деление ===== */
+{p:1,t:'Умножение и деление на 2 и 3',ex:'3 · 7, 18 : 3',g:()=>mTab([2,3])},
+{p:1,t:'Чётные и нечётные числа',ex:'Делится ли на 2 без остатка?',g(){const n=R(2,99),ev=n%2===0;const k=Math.random();
+  if(k<.7)return{q:`Число <b>${n}</b> — чётное или нечётное?`,opts:['чётное','нечётное'],a:ev?'чётное':'нечётное',hint:'Посмотри на последнюю цифру. Если она 0, 2, 4, 6 или 8 — число чётное.',sol:`Последняя цифра ${n%10} — число ${ev?'чётное':'нечётное'}.`};
+  const m=2*R(4,15)+(Math.random()<.5?1:0);return{q:`В комнате ${nf(m,FF.kit)}. Можно ли разбить всех котят на пары, чтобы никто не остался один?`,opts:['да','нет'],a:m%2?'нет':'да',hint:'На пары делятся без остатка только чётные числа.',sol:`${m} — ${m%2?'нечётное число, один котёнок останется без пары':'чётное число, все разбились на пары'}.`};}},
+{p:1,t:'Цена, количество, стоимость',ex:'Сколько стоят 4 мышки по 6 р.?',g(){const t=pick(TOYS),pr=R(2,9),n=R(2,9),c=mc(),cost=pr*n,k=R(0,2);
+  if(k===0)return{q:`Одна игрушка-${t[0]} стоит ${pr} р. Сколько стоят ${tw(n,t)}?`,a:cost,hint:'Стоимость = цена · количество.',sol:`${pr} · ${n} = ${cost} (р.)`};
+  if(k===1)return{q:`${c[0]} купил${c[2]?'а':''} ${tw(n,t)} и заплатил${c[2]?'а':''} ${cost} р. Сколько стоит одна игрушка?`,a:pr,hint:'Цена = стоимость : количество.',sol:`${cost} : ${n} = ${pr} (р.)`};
+  return{q:`Игрушка-${t[0]} стоит ${pr} р. Сколько таких игрушек можно купить на ${cost} р.?`,a:n,hint:'Количество = стоимость : цена.',sol:`${cost} : ${pr} = ${n} (шт.)`};}},
+{p:1,t:'Порядок действий',ex:'5 + 3 · 4,  (5 + 3) · 4',g(){const t=R(0,4);let e;
+  if(t===0){const a=R(2,30),b=R(2,9),c=R(2,9);e=`${a} + ${b} · ${c}`;}
+  else if(t===1){const a=R(2,9),b=R(1,9),c=R(2,6);e=`(${a} + ${b}) · ${c}`;}
+  else if(t===2){const c=R(2,9),q=R(2,9),a=R(c*q+1,c*q+40);e=`${a} − ${c*q} : ${c}`;}
+  else if(t===3){const b=R(2,9),c=R(2,9),a=b*c+R(1,30);e=`(${a} − ${b*c}) + ${b} · ${c}`;}
+  else{const a=R(2,9),b=R(2,9),c=R(2,5),d=R(1,20);e=`${a} · ${b} − ${d} + ${c}`;if(mExpr(e)<0)e=`${a} · ${b} + ${d} − ${c}`;}
+  const v=mExpr(e);return{q:`Найди значение выражения:<br><b>${e}</b>`,a:v,hint:OPS,sol:`${e} = ${v}`};}},
+{p:1,t:'Масса и общая масса',ex:'4 пакета по 3 кг',g(){const n=R(2,9),m=R(2,9),k=R(0,2),c=mc();
+  if(k===0)return{q:`В одном пакете ${m} кг корма. Сколько килограммов корма в ${n} таких пакетах?`,a:m*n,hint:'Масса одного пакета · количество пакетов.',sol:`${m} · ${n} = ${m*n} (кг)`};
+  if(k===1)return{q:`${c[0]} помогал${c[2]?'а':''} разложить ${m*n} кг корма поровну в ${nf(n,FF.bag)}. Сколько килограммов в каждом пакете?`,a:m,hint:'Общую массу делим на количество пакетов.',sol:`${m*n} : ${n} = ${m} (кг)`};
+  let n2=R(2,9);if(n2===n)n2=n<9?n+1:n-1;return{q:`В ${n} одинаковых пакетах ${m*n} кг корма. Сколько килограммов в ${n2} таких же пакетах?`,a:m*n2,hint:`Сначала узнай, сколько в одном пакете: ${m*n} : ${n}.`,sol:`1) ${m*n} : ${n} = ${m} (кг)  2) ${m} · ${n2} = ${m*n2} (кг)`};}},
+{p:1,t:'Умножение и деление на 4',ex:'4 · 8, 36 : 4',g:()=>mTab([4])},
+{p:1,t:'Увеличить в несколько раз',ex:'В 3 раза больше или на 3 больше?',g(){const [c1,c2]=mc2(),a=R(2,9),k=R(2,5),na=Math.random()<.35;const t=pick(TOYS);
+  if(na)return{q:`У ${c1[1]} ${tw(a,t)}, а у ${c2[1]} на ${k} больше. Сколько игрушек у ${c2[1]}?`,a:a+k,hint:'«На … больше» — прибавляем.',sol:`${a} + ${k} = ${a+k}`};
+  return{q:`У ${c1[1]} ${tw(a,t)}, а у ${c2[1]} в ${RAZ(k)} больше. Сколько игрушек у ${c2[1]}?`,a:a*k,hint:'«В несколько раз больше» — умножаем.',sol:`${a} · ${k} = ${a*k}`};}},
+{p:1,t:'Уменьшить в несколько раз',ex:'В 4 раза меньше или на 4 меньше?',g(){const [c1,c2]=mc2(),k=R(2,5),b=R(2,9),a=b*k,na=Math.random()<.35;
+  if(na)return{q:`${c1[0]} поймал${c1[2]?'а':''} ${nf(a,FF.fish)}, а ${c2[0]} — на ${k} меньше. Сколько рыбок поймал${c2[2]?'а':''} ${c2[0]}?`,a:a-k,hint:'«На … меньше» — вычитаем.',sol:`${a} − ${k} = ${a-k} (р.)`};
+  return{q:`${c1[0]} поймал${c1[2]?'а':''} ${nf(a,FF.fish)}, а ${c2[0]} — в ${RAZ(k)} меньше. Сколько рыбок поймал${c2[2]?'а':''} ${c2[0]}?`,a:b,hint:'«В несколько раз меньше» — делим.',sol:`${a} : ${k} = ${b} (р.)`};}},
+{p:1,t:'Умножение и деление на 5',ex:'5 · 7, 45 : 5',g:()=>mTab([5])},
+{p:1,t:'Во сколько раз больше?',ex:'Во сколько раз 24 больше, чем 6?',g(){const b=R(2,9),k=R(2,6),a=b*k,t=Math.random();
+  if(t<.4)return{q:`Во сколько раз ${a} больше, чем ${b}?`,a:k,hint:'Чтобы узнать, во сколько раз одно число больше другого, большее делим на меньшее.',sol:`${a} : ${b} = ${k} (раза)`};
+  const [c1,c2]=mc2();if(t<.75)return{q:`У ${c1[1]} ${nf(a,FF.bow)}, а у ${c2[1]} ${b}. Во сколько раз у ${c1[1]} бантиков больше?`,a:k,hint:'«Во сколько раз» — делим большее на меньшее.',sol:`${a} : ${b} = ${k} (раза)`};
+  return{q:`У ${c1[1]} ${nf(a,FF.bow)}, а у ${c2[1]} ${b}. На сколько у ${c1[1]} бантиков больше?`,a:a-b,hint:'«На сколько больше» — из большего вычитаем меньшее.',sol:`${a} − ${b} = ${a-b} (б.)`};}},
+{p:1,t:'Умножение и деление на 6',ex:'6 · 7, 54 : 6',g:()=>mTab([6])},
+{p:1,t:'Умножение и деление на 7',ex:'7 · 8, 63 : 7',g:()=>mTab([7])},
+{p:1,t:'Площадь и периметр',ex:'Прямоугольник 6 см и 4 см',g(){const a=R(2,9),b=R(2,6),per=Math.random()<.35;const pic=mRect(a,b);
+  if(Math.random()<.4){const c=mc();return{q:`Коврик для котика ${c[1]} — прямоугольник длиной ${a} дм и шириной ${b} дм. ${per?'Найди периметр коврика (в дм).':'Найди площадь коврика (в квадратных дециметрах).'}`,a:per?2*(a+b):a*b,pic,hint:per?'Периметр — длина всех сторон: (длина + ширина) · 2.':'Площадь прямоугольника = длина · ширина.',sol:per?`(${a} + ${b}) · 2 = ${2*(a+b)} (дм)`:`${a} · ${b} = ${a*b} (кв. дм)`};}
+  return{q:`Длина прямоугольника ${a} см, ширина ${b} см. ${per?'Чему равен периметр (в см)?':'Чему равна площадь (в квадратных сантиметрах)?'}`,a:per?2*(a+b):a*b,pic,hint:per?'Периметр = (длина + ширина) · 2.':'Посчитай квадратики: в каждом ряду по '+a+', рядов '+b+'.',sol:per?`(${a} + ${b}) · 2 = ${2*(a+b)} (см)`:`${a} · ${b} = ${a*b} (кв. см)`};}},
+{p:1,t:'Умножение и деление на 8',ex:'8 · 6, 72 : 8',g:()=>mTab([8])},
+{p:1,t:'Умножение и деление на 9',ex:'9 · 7, 81 : 9',g:()=>mTab([9])},
+{p:1,t:'Квадратный дециметр и метр',ex:'1 дм² = 100 см²',g(){const k=R(0,3),n=R(2,9);
+  if(k===0)return{q:`${n} кв. дм = ? кв. см`,a:n*100,hint:'1 кв. дм = 100 кв. см.',sol:`${n} · 100 = ${n*100} кв. см`};
+  if(k===1)return{q:`${n*100} кв. см = ? кв. дм`,a:n,hint:'В 1 кв. дм 100 кв. см. Сколько раз по 100?',sol:`${n*100} : 100 = ${n} кв. дм`};
+  if(k===2)return{q:`${n} кв. м = ? кв. дм`,a:n*100,hint:'1 кв. м = 100 кв. дм.',sol:`${n} кв. м = ${n*100} кв. дм`};
+  return{q:'Что больше: 1 кв. дм или 90 кв. см?',opts:['1 кв. дм','90 кв. см','одинаково'],a:'1 кв. дм',hint:'1 кв. дм = 100 кв. см.',sol:'1 кв. дм = 100 кв. см, а 100 больше 90.'};}},
+{p:1,t:'Умножение на 1 и на 0',ex:'7 · 1, 0 · 5, 6 : 6',g(){const a=R(2,99),k=R(0,4);
+  const L=[[`${a} · 1`,a,'Если число умножить на 1, получится то же число.'],[`${a} · 0`,0,'Если число умножить на 0, получится 0.'],[`0 : ${R(2,9)}`,0,'0 разделить на любое число — будет 0.'],[`${a} : ${a}`,1,'Число, разделённое на само себя, даёт 1.'],[`${a} : 1`,a,'При делении на 1 получается то же число.']][k];
+  return{q:`${L[0]} = ?`,a:L[1],hint:L[2],sol:`${L[0]} = ${L[1]}`};}},
+{p:1,t:'Доли, круг и диаметр',ex:'Найди 1/4 от 20; радиус и диаметр',g(){const k=Math.random(),d=R(2,6),D={2:['половину','половина'],3:['треть','треть'],4:['четверть','четверть'],5:['пятую часть','пятая часть'],6:['шестую часть','шестая часть']}[d];
+  if(k<.4){const n=d*R(2,9);return{q:`Найди 1/${d} от ${n}. (Это ${D[1]} числа.)`,a:n/d,hint:`Чтобы найти 1/${d} числа, раздели его на ${d}.`,sol:`${n} : ${d} = ${n/d}`};}
+  if(k<.7){const n=R(2,9),c=mc();return{q:`${cap(D[1])} всех рыбок ${c[1]} — это ${nf(n,FF.fish)}. Сколько всего рыбок у ${c[1]}?`,a:n*d,hint:`Целое — это ${d} таких частей. Умножь ${n} на ${d}.`,sol:`${n} · ${d} = ${n*d} (р.)`};}
+  const r=R(2,9);if(Math.random()<.5)return{q:`Радиус круглой лежанки ${r} дм. Чему равен её диаметр (в дм)?`,a:2*r,pic:mCircle(),hint:'Диаметр в 2 раза больше радиуса.',sol:`${r} · 2 = ${2*r} (дм)`};
+  return{q:`Диаметр круглого коврика ${2*r} дм. Чему равен его радиус (в дм)?`,a:r,pic:mCircle(),hint:'Радиус в 2 раза меньше диаметра.',sol:`${2*r} : 2 = ${r} (дм)`};}},
+{p:1,t:'Единицы времени',ex:'1 сутки = 24 часа',g(){const k=R(0,5),n=R(2,5);
+  const L=[[`${n} сут. = ? ч`,n*24,'В 1 сутках 24 часа.'],[`${n} нед. = ? сут.`,n*7,'В 1 неделе 7 суток.'],[`${n} г. = ? мес.`,n*12,'В 1 году 12 месяцев.'],[`${n} ч = ? мин`,n*60,'В 1 часе 60 минут.'],null,null][k];
+  if(L)return{q:L[0],a:L[1],hint:L[2],sol:`${L[0].replace('?',L[1])}`};
+  if(k===4){const m=R(5,55);return{q:`1 ч ${m} мин = ? мин`,a:60+m,hint:'1 ч = 60 мин. Прибавь минуты.',sol:`60 + ${m} = ${60+m} мин`};}
+  const c=mc(),s=R(8,12),e=s+R(1,4);return{q:`${c[0]} уснул${c[2]?'а':''} в ${s} ч и проснул${c[2]?'ась':'ся'} в ${e} ч. Сколько часов спал${c[2]?'а':''} ${c[0]}?`,a:e-s,hint:'Из времени, когда проснулся, вычти время, когда уснул.',sol:`${e} − ${s} = ${e-s} (ч)`};}},
+/* ===== Внетабличное умножение и деление ===== */
+{p:1,t:'Умножение и деление круглых чисел',ex:'20 · 3, 80 : 4, 60 : 20',g(){const k=R(0,2);
+  if(k===0){const a=R(1,4)*10,b=R(2,Math.floor(100/a));return{q:`${a} · ${b} = ?`,a:a*b,hint:`${a} — это ${a/10} десятков. ${a/10} дес. · ${b} = ${a/10*b} дес.`,sol:`${a} · ${b} = ${a*b}`};}
+  if(k===1){const b=R(2,4),q=R(1,Math.floor(9/b))*10;const a=b*q;return{q:`${a} : ${b} = ?`,a:q,hint:`${a} — это ${a/10} десятков. ${a/10} дес. : ${b} = ${a/10/b} дес.`,sol:`${a} : ${b} = ${q}`};}
+  const b=R(1,4)*10,q=R(2,Math.floor(90/b));const a=b*q;return{q:`${a} : ${b} = ?`,a:q,hint:`Подбери: на какое число надо умножить ${b}, чтобы получить ${a}?`,sol:`${a} : ${b} = ${q}, потому что ${b} · ${q} = ${a}`};}},
+{p:1,t:'Умножение двузначного числа',ex:'23 · 4 = (20 + 3) · 4',g(){const b=R(2,6),a=R(11,Math.floor(99/b));const t=Math.floor(a/10)*10,u=a%10;
+  if(Math.random()<.3){const c=mc();return{q:`На ${nf(b,FF.shelf)} поставили по ${a} ${plural(a,['банке','банки','банок'])} корма. Сколько банок на всех полках?`,a:a*b,hint:`Разложи ${a} на десятки и единицы: (${t} + ${u}) · ${b}.`,sol:`${a} · ${b} = ${t} · ${b} + ${u} · ${b} = ${a*b} (б.)`};}
+  return{q:`${a} · ${b} = ?`,a:a*b,hint:`Умножь сумму на число: (${t} + ${u}) · ${b} = ${t} · ${b} + ${u} · ${b}.`,sol:`${t} · ${b} + ${u} · ${b} = ${t*b} + ${u*b} = ${a*b}`};}},
+{p:1,t:'Деление двузначного числа',ex:'72 : 4,  87 : 29',g(){if(Math.random()<.35){const b=R(11,32),q=R(2,Math.floor(99/b));return{q:`${b*q} : ${b} = ?`,a:q,hint:`Подбирай частное: ${b} · 2 = ${b*2}, ${b} · 3 = ${b*3}…`,sol:`${b*q} : ${b} = ${q}, потому что ${b} · ${q} = ${b*q}`};}
+  const b=R(2,6),q=R(11,Math.floor(99/b)),a=b*q;const t=Math.floor(a/(b*10))*b*10;const rest=a-t;
+  return{q:`${a} : ${b} = ?`,a:q,hint:t?`Разложи ${a} на удобные слагаемые: ${t} + ${rest}. Раздели каждое на ${b}.`:`Подбери число, которое при умножении на ${b} даст ${a}.`,sol:t?`(${t} + ${rest}) : ${b} = ${t/b} + ${rest/b} = ${q}`:`${a} : ${b} = ${q}`};}},
+{p:1,t:'Уравнения с умножением и делением',ex:'x · 4 = 36,  x : 3 = 8',g(){const a=R(2,9),b=R(2,9),k=R(0,3);
+  if(k===0)return{q:`Реши уравнение:<br><b>x · ${a} = ${a*b}</b>`,a:b,hint:'Чтобы найти неизвестный множитель, произведение делят на известный множитель.',sol:`x = ${a*b} : ${a},  x = ${b}`};
+  if(k===1)return{q:`Реши уравнение:<br><b>${a} · x = ${a*b}</b>`,a:b,hint:'Неизвестный множитель: произведение : известный множитель.',sol:`x = ${a*b} : ${a},  x = ${b}`};
+  if(k===2)return{q:`Реши уравнение:<br><b>x : ${a} = ${b}</b>`,a:a*b,hint:'Чтобы найти неизвестное делимое, частное умножают на делитель.',sol:`x = ${b} · ${a},  x = ${a*b}`};
+  return{q:`Реши уравнение:<br><b>${a*b} : x = ${b}</b>`,a:a,hint:'Чтобы найти неизвестный делитель, делимое делят на частное.',sol:`x = ${a*b} : ${b},  x = ${a}`};}},
+{p:1,t:'Деление с остатком',ex:'17 : 5 = 3 (ост. 2)',g(){const b=R(2,9),q=R(2,9),r=R(1,b-1),a=b*q+r;
+  if(Math.random()<.5){return{q:`${a} : ${b} = ? (ост. ?)`,a:[q,r],hint:`Найди самое большое число до ${a}, которое делится на ${b}: это ${b*q}. Остаток должен быть меньше ${b}.`,sol:`${a} : ${b} = ${q} (ост. ${r}), ${b} · ${q} + ${r} = ${a}`};}
+  return{q:`Котята разложили ${nf(a,FISHA)} по ${b} в миску. Сколько мисок наполнили и сколько рыбок осталось?`,a:[q,r],hint:`Раздели ${a} на ${b} с остатком.`,sol:`${a} : ${b} = ${q} (ост. ${r}) — ${nf(q,FF.bowl)}, остал${r===1?'ась':'ось'} ${nf(r,FF.fish)}`};}},
+/* ===== Часть 2. Числа от 1 до 1000 ===== */
+{p:2,t:'Сотни, десятки, единицы',ex:'Сколько сотен в числе 457?',g(){const n=R(101,999),h=Math.floor(n/100),d=Math.floor(n/10)%10,u=n%10,k=R(0,4);
+  if(k===0)return{q:`Сколько сотен в числе ${n}?`,a:h,hint:'Сотни — первая цифра трёхзначного числа.',sol:`${n} = ${h} сот. ${d} дес. ${u} ед.`};
+  if(k===1)return{q:`Сколько всего десятков в числе ${n}?`,a:Math.floor(n/10),hint:`В ${h} сотнях ${h*10} десятков, и ещё ${d}.`,sol:`Всего ${Math.floor(n/10)} дес.`};
+  if(k===2)return{q:`Запиши число: ${h} сот. ${d} дес. ${u} ед.`,a:n,hint:'Пиши цифры по порядку: сотни, десятки, единицы. Если разряда нет — пиши 0.',sol:`${n}`};
+  if(k===3)return{q:`Какое число идёт сразу после ${n===999?998:n}?`,a:(n===999?998:n)+1,hint:'Прибавь 1.',sol:`${(n===999?998:n)+1}`};
+  return{q:`Какое число стоит перед ${n}?`,a:n-1,hint:'Вычти 1.',sol:`${n-1}`};}},
+{p:2,t:'Разрядные слагаемые, в 10 и 100 раз',ex:'300 + 40 + 7;  48 · 10',g(){const k=R(0,3);
+  if(k===0){const h=R(1,9),d=R(0,9),u=R(0,9);const parts=[h*100,d*10,u].filter(x=>x);return{q:`${parts.join(' + ')} = ?`,a:h*100+d*10+u,hint:'Запиши сотни, десятки и единицы одним числом.',sol:`${h*100+d*10+u}`};}
+  if(k===1){const a=R(2,99);return{q:`Увеличь ${a} в 10 раз.`,a:a*10,hint:'Чтобы увеличить в 10 раз, припиши справа 0.',sol:`${a} · 10 = ${a*10}`};}
+  if(k===2){const a=R(2,9);return{q:`${a} · 100 = ?`,a:a*100,hint:'Умножить на 100 — приписать два нуля.',sol:`${a} · 100 = ${a*100}`};}
+  const a=R(2,99)*10;return{q:`Уменьши ${a} в 10 раз.`,a:a/10,hint:'Чтобы уменьшить круглое число в 10 раз, убери один 0 справа.',sol:`${a} : 10 = ${a/10}`};}},
+{p:2,t:'Сравнение трёхзначных чисел',ex:'457 и 475',g(){let a=R(100,999),b=Math.random()<.5?R(100,999):Number([...String(a)].reverse().join(''))||a;if(b<100)b=a+R(1,9);if(Math.random()<.15)b=a;
+  const s=a>b?'>':a<b?'<':'=';return{q:`Сравни числа: <b>${a} ☐ ${b}</b>`,opts:['>','<','='],a:s,hint:'Сравнивай сначала сотни, потом десятки, потом единицы.',sol:`${a} ${s} ${b}`};}},
+{p:2,t:'Грамм и килограмм',ex:'1 кг = 1000 г',g(){const k=R(0,3);
+  if(k===0){const n=R(2,9);return{q:`${n} кг = ? г`,a:n*1000,hint:'1 кг = 1000 г.',sol:`${n} кг = ${n*1000} г`};}
+  if(k===1){const n=R(1,5),g=R(1,9)*100;return{q:`${n} кг ${g} г = ? г`,a:n*1000+g,hint:`${n} кг = ${n*1000} г, и ещё ${g} г.`,sol:`${n*1000} + ${g} = ${n*1000+g} г`};}
+  if(k===2){const g=R(1,4)*100,n=R(2,5);return{q:`Пакетик корма весит ${g} г. Сколько граммов весят ${n} таких ${plural(n,['пакетика','пакетика','пакетиков'])}?`,a:g*n,hint:'Масса одного · количество.',sol:`${g} · ${n} = ${g*n} (г)`};}
+  return{q:'Что тяжелее: 1 кг ваты или 1000 г рыбы?',opts:['вата','рыба','одинаково'],a:'одинаково',hint:'1 кг = 1000 г.',sol:'Одинаково: 1 кг = 1000 г.'};}},
+{p:2,t:'Римские цифры',ex:'XIV = 14',g(){const rom=n=>{const v=[[100,'C'],[90,'XC'],[50,'L'],[40,'XL'],[10,'X'],[9,'IX'],[5,'V'],[4,'IV'],[1,'I']];let s='';v.forEach(([a,c])=>{while(n>=a){s+=c;n-=a;}});return s;};
+  const n=Math.random()<.7?R(1,39):pick([40,45,50,51,60,90,100]);
+  if(Math.random()<.6)return{q:`Какое число записано римскими цифрами: <b>${rom(n)}</b>?`,a:n,hint:'I = 1, V = 5, X = 10, L = 50, C = 100. Меньшая цифра перед большей вычитается: IV = 4, IX = 9.',sol:`${rom(n)} = ${n}`};
+  const o=new Set([rom(n)]);while(o.size<3){o.add(rom(Math.max(1,n+R(-6,6))));}return{q:`Как записать число ${n} римскими цифрами?`,opts:shuffle([...o]),a:rom(n),hint:'I = 1, V = 5, X = 10, L = 50, C = 100.',sol:`${n} = ${rom(n)}`};}},
+{p:2,t:'Сложение и вычитание устно',ex:'450 + 30, 620 − 200, 470 + 80',g(){const k=R(0,3);let a,b,plus=Math.random()<.5;
+  if(k===0){a=R(1,8)*100+R(0,9)*10;b=R(1,9)*100;}else if(k===1){a=R(1,8)*100+R(1,9)*10;b=R(1,9)*10;}else if(k===2){a=R(2,9)*100+R(0,99);b=R(1,9);}else{a=R(1,9)*100;b=R(1,9)*10+R(0,9);}
+  if(plus&&a+b>1000)plus=false;if(!plus&&a-b<0){const t=a;a=b;b=t;}const r=plus?a+b:a-b;
+  return{q:`${a} ${plus?'+':'−'} ${b} = ?`,a:r,hint:'Действуй по разрядам: сотни с сотнями, десятки с десятками, единицы с единицами.',sol:`${a} ${plus?'+':'−'} ${b} = ${r}`};}},
+{p:2,t:'Письменное сложение',ex:'Сложение в столбик',g(){const a=R(105,689),b=R(105,999-a);if(Math.random()<.3){const c=mc();return{q:`В приюте для котиков за осень съели ${nf(a,['банку','банки','банок'])} корма, а за зиму — ${b}. Сколько банок съели за осень и зиму?`,a:a+b,pic:mCol(a,b,'+'),hint:'Сложи в столбик: единицы под единицами, десятки под десятками.',sol:`${a} + ${b} = ${a+b} (б.)`};}
+  return{q:'Сложи в столбик:',a:a+b,pic:mCol(a,b,'+'),hint:'Начинай с единиц. Если получилось 10 или больше — запиши единицы, а десяток запомни и прибавь к десяткам.',sol:`${a} + ${b} = ${a+b}`};}},
+{p:2,t:'Письменное вычитание',ex:'Вычитание в столбик',g(){const a=R(300,999),b=R(101,a-30);if(Math.random()<.3){return{q:`В большом мешке было ${a} г корма. Котики съели ${b} г. Сколько граммов корма осталось?`,a:a-b,pic:mCol(a,b,'−'),hint:'Вычитай в столбик, начиная с единиц. Если не хватает — займи десяток.',sol:`${a} − ${b} = ${a-b} (г)`};}
+  return{q:'Вычти в столбик:',a:a-b,pic:mCol(a,b,'−'),hint:'Начинай с единиц. Если из меньшей цифры не вычитается большая, займи 1 десяток (это 10 единиц).',sol:`${a} − ${b} = ${a-b}`};}},
+{p:2,t:'Виды треугольников',ex:'Равносторонний, равнобедренный…',g(){const k=R(0,2);let s;if(k===0){const a=R(3,9);s=[a,a,a];}else if(k===1){const a=R(3,9);let b=R(2,9);if(b===a)b=a+1;s=shuffle([a,a,b]);}else{s=shuffle([R(3,4),R(5,6),R(7,8)]);}
+  const nm=['равносторонний','равнобедренный','разносторонний'][k];
+  if(Math.random()<.65)return{q:`Стороны треугольника ${s.join(' см, ')} см. Какой это треугольник?`,opts:['равносторонний','равнобедренный','разносторонний'],a:nm,hint:'Все стороны равны — равносторонний. Две равны — равнобедренный. Все разные — разносторонний.',sol:`Это ${nm} треугольник.`};
+  return{q:`Стороны треугольника ${s.join(' см, ')} см. Найди его периметр (в см).`,a:s[0]+s[1]+s[2],hint:'Периметр — сумма длин всех сторон.',sol:`${s.join(' + ')} = ${s[0]+s[1]+s[2]} (см)`};}},
+{p:2,t:'Умножение и деление устно',ex:'120 · 3,  480 : 4',g(){const b=R(2,5);const q=R(2,Math.floor(99/b))*10;const k=R(0,2);
+  if(k===0)return{q:`${q} · ${b} = ?`,a:q*b,hint:`${q} — это ${q/10} десятков. Умножь десятки: ${q/10} · ${b} = ${q/10*b} дес.`,sol:`${q} · ${b} = ${q*b}`};
+  if(k===1)return{q:`${q*b} : ${b} = ?`,a:q,hint:`${q*b} — это ${q*b/10} десятков. Раздели десятки на ${b}.`,sol:`${q*b} : ${b} = ${q}`};
+  const h=R(2,9)*100,d=pick([2,4,5].filter(x=>h%x===0&&h/x%10===0)||[2]);return{q:`${h} : ${d} = ?`,a:h/d,hint:`${h} — это ${h/10} десятков. Раздели их на ${d}.`,sol:`${h} : ${d} = ${h/d}`};}},
+{p:2,t:'Письменное умножение',ex:'127 · 6 в столбик',g(){const b=R(2,9),a=R(102,Math.floor(999/b));if(Math.random()<.3){return{q:`Котёнок съедает за день ${a} г корма. Сколько граммов корма нужно на ${b} ${plural(b,['день','дня','дней'])}?`,a:a*b,pic:mCol(a,b,'·'),hint:'Умножай в столбик: сначала единицы, потом десятки, потом сотни. Не забывай прибавлять запомненное.',sol:`${a} · ${b} = ${a*b} (г)`};}
+  return{q:'Умножь в столбик:',a:a*b,pic:mCol(a,b,'·'),hint:'Умножай по разрядам, начиная с единиц. Запомненные десятки прибавляй к следующему разряду.',sol:`${a} · ${b} = ${a*b}`};}},
+{p:2,t:'Письменное деление',ex:'856 : 4 уголком',g(){const b=R(2,9),q=R(Math.ceil(100/b)+1,Math.floor(999/b)),a=b*q;if(Math.random()<.3){return{q:`Повар приюта разложил ${nf(a,FISHA)} поровну в ${b} ${plural(b,['большую миску','большие миски','больших мисок'])}. Сколько рыбок в каждой миске?`,a:q,hint:'Дели уголком: найди первое неполное делимое, потом сносите следующую цифру.',sol:`${a} : ${b} = ${q} (р.)`};}
+  return{q:`Раздели уголком: <b>${a} : ${b}</b>`,a:q,hint:'Первое неполное делимое — число, которое уже делится на '+b+'. Сколько цифр будет в частном? Потом дели по разрядам и проверь умножением.',sol:`${a} : ${b} = ${q}, проверка: ${q} · ${b} = ${a}`};}},
+{p:2,t:'Итоговое повторение',ex:'Всё вперемешку',g(){return MT[R(0,MT.length-2)].g();}}
+];
+function mRect(a,b){const u=Math.min(30,Math.floor(300/a),Math.floor(170/b));const W=a*u,H=b*u,x0=(340-W)/2;let s=`<svg viewBox="0 0 340 ${H+40}" class="mpic" aria-hidden="true"><rect x="${x0}" y="10" width="${W}" height="${H}" fill="#FFF1C7" stroke="${LINE}" stroke-width="3" rx="2"/>`;
+  for(let i=1;i<a;i++)s+=`<path d="M${x0+i*u},10 v${H}" stroke="#E9C77A" stroke-width="1.5"/>`;for(let j=1;j<b;j++)s+=`<path d="M${x0},${10+j*u} h${W}" stroke="#E9C77A" stroke-width="1.5"/>`;
+  return s+`<text x="170" y="${H+32}" text-anchor="middle" font-family="Nunito" font-weight="800" font-size="18" fill="${LINE}">${a}</text><text x="${x0-8}" y="${10+H/2+6}" text-anchor="end" font-family="Nunito" font-weight="800" font-size="18" fill="${LINE}">${b}</text></svg>`;}
+function mCircle(){return `<svg viewBox="0 0 340 150" class="mpic" aria-hidden="true"><circle cx="170" cy="75" r="62" fill="#DDEBFF" stroke="${LINE}" stroke-width="3"/><circle cx="170" cy="75" r="4" fill="${LINE}"/><path d="M170,75 L232,75" stroke="#E0457E" stroke-width="3"/><text x="201" y="68" text-anchor="middle" font-family="Nunito" font-weight="800" font-size="15" fill="#E0457E">радиус</text><path d="M108,75 L170,75" stroke="#3B82D0" stroke-width="3" stroke-dasharray="6 4"/><text x="150" y="98" text-anchor="middle" font-family="Nunito" font-weight="800" font-size="15" fill="#3B82D0">диаметр — через весь круг</text></svg>`;}
+function mCol(a,b,op){const w=Math.max(String(a).length,String(b).length)+1;const pad=x=>String(x).padStart(w,' ');return `<pre class="mcol" aria-label="${a} ${op} ${b}">${esc(pad(a))}\n${op}${esc(pad(b)).slice(1)}\n${'─'.repeat(w)}</pre>`;}
+
+/* ---------- состояние и экран «Учебник» ---------- */
+const MN=MT.length,MGOAL=6,MROUND=8;
+function mInit(){if(!S.moro||typeof S.moro!=='object')S.moro={open:1,st:{},best:{}};if(!S.moro.st)S.moro.st={};S.moro.open=Math.max(1,Math.min(MN,parseInt(S.moro.open,10)||1));}
+mInit();
+const mDone=()=>Object.keys(S.moro.st).filter(k=>S.moro.st[k]>0).length;
+let MP=null;
+const mStars=n=>`<span class="mstars" aria-label="звёзд: ${n} из 3">${[0,1,2].map(i=>`<i class="${i<n?'on':''}">★</i>`).join('')}</span>`;
+function renderMoro(){
+  const rows=MT.map((m,i)=>{const n=i+1,lock=n>S.moro.open,st=S.moro.st[n]||0;
+    const head=i===0?`<h3 class="mpart">Часть 1 · числа до 100, умножение и деление</h3>`:(m.p===2&&MT[i-1].p===1?`<h3 class="mpart">Часть 2 · числа до 1000</h3>`:'');
+    return head+`<button class="lvl mlv ${lock?'locked':''} ${n===S.moro.open&&!st?'cur':''}" data-mt="${n}"><span class="num">${lock?('<svg viewBox="0 0 24 24" width="22" height="22" aria-label="закрыто"><rect x="5" y="11" width="14" height="10" rx="3" fill="#5A4A63"/><path d="M8,11 V8 a4,4 0 0 1 8,0 V11" fill="none" stroke="#5A4A63" stroke-width="2.5"/></svg>'):n}</span><span style="min-width:0"><b>${m.t}</b><small>${lock?'Откроется после темы '+(n-1):m.ex}</small>${lock?'':mStars(st)}</span></button>`;}).join('');
+  app.innerHTML=topbar('Учебник · 3 класс',true)+`<p class="muted" style="margin:0;font-size:17px">Все темы учебника по порядку. В каждой теме ${MROUND} заданий. Реши без ошибок с первого раза хотя бы ${MGOAL} — и откроется следующая тема. Пройдено тем: ${mDone()} из ${MN}.</p><div class="grid levels">${rows}</div>`;
+}
+function mStart(n){mInit();if(n>S.moro.open){toast('Эта тема пока закрыта.');return;}screen='mplay';MP={n,i:0,ok:0,fish:0,x:null,tries:0,inp:['',''],act:0,fb:null,wait:false};mNext(true);}
+function mNext(first){if(!first)MP.i++;if(MP.i>=MROUND){mFinish();return;}let x,g=0;do{x=MT[MP.n-1].g();g++;}while(MP.last&&x.q===MP.last&&g<6);MP.last=x.q;MP.x=x;MP.tries=0;MP.inp=['',''];MP.act=0;MP.fb=null;MP.wait=false;MP.bad=[];mRender();window.scrollTo(0,0);}
+const mGain=n=>1+Math.floor((n-1)/8);
+function mRender(){const x=MP.x,m=MT[MP.n-1];const two=Array.isArray(x.a);
+  const dots=`<div class="mdots">${Array.from({length:MROUND},(_,i)=>`<i class="${i<MP.i?'done':i===MP.i?'cur':''}"></i>`).join('')}</div>`;
+  let ans;
+  if(x.opts)ans=`<div class="mopts">${x.opts.map((o,i)=>`<button class="btn mopt ${MP.bad&&MP.bad.includes(i)?'dead':''}" data-mo="${i}" ${MP.wait?'disabled':''}>${esc(o)}</button>`).join('')}</div>`;
+  else ans=`<div class="row" style="justify-content:center;align-items:center;gap:10px">${two?`<span>частное</span>`:''}<button class="box ${MP.act===0?'act':''}" data-mbox="0">${esc(MP.inp[0])}</button>${two?`<span>ост.</span><button class="box ${MP.act===1?'act':''}" data-mbox="1">${esc(MP.inp[1])}</button>`:''}</div>${MP.wait?'':`<div class="keypad">${[1,2,3,4,5,6,7,8,9,0].map(d=>`<button class="key" data-mk="${d}">${d}</button>`).join('')}<button class="key del" data-mk="del" style="grid-column:span 2">Стереть</button><button class="key ok" data-mk="ok" style="grid-column:span 3">Готово</button></div>`}`;
+  const fb=MP.fb?`<div class="fb ${MP.fb.ok?'yes':'no'}">${MP.fb.t}</div>`:'';
+  app.innerHTML=topbar(m.t,true)+`<div class="card mcard pop">${dots}<div class="mq">${/[а-яё]/i.test(x.q)?x.q:'<b>'+x.q+'</b>'}</div>${x.pic||''}${ans}${fb}
+  <div class="row" style="justify-content:center">${MP.wait?`<button class="btn main" data-mact="next">${MP.i+1>=MROUND?'Итог':'Дальше'}</button>`:`<button class="btn small sky" data-mact="read">Прочитай мне</button><button class="btn small" data-mact="hint">Подсказка</button>`}</div></div>`;
+}
+function mCheck(v){const x=MP.x;let ok;if(Array.isArray(x.a))ok=+v[0]===x.a[0]&&+v[1]===x.a[1];else if(x.opts)ok=v===x.a;else ok=+v===x.a;
+  if(ok){const first=MP.tries===0;if(first){MP.ok++;const g=mGain(MP.n);MP.fish+=g;S.fish+=g;save();}MP.wait=true;MP.fb={ok:true,t:`${first?'Верно! +'+mGain(MP.n)+' '+pw(mGain(MP.n),'fish')+'. ':'Теперь верно! '}<br><span class="msol">${x.sol}</span>`};chime();purrSoft();}
+  else{MP.tries++;if(MP.tries>=2){MP.wait=true;MP.fb={ok:false,t:`Ничего страшного! Правильно так:<br><span class="msol">${x.sol}</span>`};}else{MP.fb={ok:false,t:`Не совсем. Подсказка: ${x.hint}`};MP.inp=['',''];MP.act=0;}}
+  mRender();}
+function mKey(k){if(!MP||MP.wait)return;const two=Array.isArray(MP.x.a);const i=MP.act;
+  if(k==='del'){MP.inp[i]=MP.inp[i].slice(0,-1);}
+  else if(k==='ok'){if(MP.inp[0]===''||(two&&MP.inp[1]==='')){MP.fb={ok:false,t:two?'Впиши частное и остаток.':'Впиши ответ кнопками с цифрами.'};mRender();return;}mCheck(two?MP.inp:MP.inp[0]);return;}
+  else if(MP.inp[i].length<4){MP.inp[i]=(MP.inp[i]==='0'?'':MP.inp[i])+k;if(two&&i===0&&MP.inp[0].length>=String(MP.x.a[0]).length)MP.act=1;}
+  mRender();}
+function mFinish(){const n=MP.n,ok=MP.ok,st=ok>=8?3:ok>=7?2:ok>=MGOAL?1:0;const bonus=st?4+Math.floor(n/2)+st*2:0;S.fish+=bonus;MP.fish+=bonus;
+  const prev=S.moro.st[n]||0;if(st>prev)S.moro.st[n]=st;let opened=false;if(st&&n===S.moro.open&&n<MN){S.moro.open++;opened=true;}save();
+  if(st){chime();confetti();}
+  layer.innerHTML=`<div class="overlay" role="dialog" aria-modal="true"><div class="modal center reward pop">${catSVG(S.cat,{wear:S.wear,mood:st?'happy':'normal'},'cat')}
+  <h2>${st?'Тема пройдена!':'Хорошая тренировка!'}</h2>${mStars(st)}<p style="margin:0">С первого раза: ${ok} из ${MROUND}.</p><div class="big">+${MP.fish} ${pw(MP.fish,'fish')}</div>
+  ${st?'':`<p style="margin:0">Нужно хотя бы ${MGOAL} с первого раза. Попробуй ещё раз — у тебя получится!</p>`}
+  ${opened?`<p style="margin:0;background:var(--sun2);padding:10px 14px;border-radius:16px">Открыта новая тема: «${MT[n].t}»!</p>`:''}
+  <div class="row" style="justify-content:center"><button class="btn main" data-mact="again">${st?'Ещё раз':'Попробовать ещё'}</button>${opened?`<button class="btn sun" data-mact="nextt">Новая тема</button>`:''}<button class="btn mint" data-mact="list">К темам</button></div></div></div>`;}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const d=b.dataset;
+  if(d.mt){mStart(+d.mt);return;}
+  if(d.mk!==undefined){mKey(d.mk);return;}
+  if(d.mbox!==undefined){MP.act=+d.mbox;mRender();return;}
+  if(d.mo!==undefined){if(!MP||MP.wait)return;const i=+d.mo;MP.bad=MP.bad||[];if(MP.x.opts[i]!==MP.x.a)MP.bad.push(i);mCheck(MP.x.opts[i]);if(MP.wait)MP.bad=[];return;}
+  const a=d.mact;if(!a)return;
+  if(a==='moro'){layer.innerHTML='';screen='moro';render();window.scrollTo(0,0);}
+  else if(a==='next')mNext();else if(a==='read')speak(MP.x.q.replace(/<[^>]+>/g,' ').replace(/·/g,' умножить на ').replace(/ : /g,' разделить на ').replace(/−/g,' минус ').replace(/☐/g,' и '));
+  else if(a==='munlock'){mInit();S.moro.open=MN;save();layer.innerHTML='';toast('Все темы открыты.');render();}
+  else if(a==='hint'){MP.fb={ok:false,t:'Подсказка: '+MP.x.hint};mRender();}
+  else if(a==='again'){layer.innerHTML='';mStart(MP.n);}else if(a==='nextt'){layer.innerHTML='';mStart(MP.n+1);}else if(a==='list'){layer.innerHTML='';screen='moro';render();window.scrollTo(0,0);}
+});
+document.addEventListener('keydown',e=>{if(screen!=='mplay'||!MP||layer.innerHTML)return;if(MP.wait){if(e.key==='Enter'){mNext();e.preventDefault();}return;}if(MP.x.opts)return;
+  if(/^[0-9]$/.test(e.key)){mKey(e.key);e.preventDefault();}else if(e.key==='Backspace'){mKey('del');e.preventDefault();}else if(e.key==='Enter'){mKey('ok');e.preventDefault();}});
+
+/* ---------- живые котики: анимация, прогулки по комнате, мурлыканье, котик-единорожка, новая экономика ---------- */
+CATS.unicorn={label:'Котик-единорожка',fur:'#FFFFFF',hi:'#FFFFFF',dark:'#E4D2FB',belly:'#FFFFFF',ear:'#FFC6E6',iris:'#F3C9FF',iris2:'#9B5BD6',pat:'none',tail:'url(#gRainbowT)'};
+function PET_DEFS(){return `<linearGradient id="gRainbowT" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF9FB0"/><stop offset=".2" stop-color="#FFC58A"/><stop offset=".4" stop-color="#FFE98A"/><stop offset=".6" stop-color="#9FE3B4"/><stop offset=".8" stop-color="#9CC9FF"/><stop offset="1" stop-color="#C9A6F5"/></linearGradient>`
+  +`<linearGradient id="gRainbowH" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF9FB0"/><stop offset=".2" stop-color="#FFC58A"/><stop offset=".4" stop-color="#FFE98A"/><stop offset=".6" stop-color="#9FE3B4"/><stop offset=".8" stop-color="#9CC9FF"/><stop offset="1" stop-color="#C9A6F5"/></linearGradient>`
+  +`<radialGradient id="gCrystal" cx="40%" cy="30%" r="75%"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".6" stop-color="#E3F3FF"/><stop offset="1" stop-color="#B7D8F5"/></radialGradient>`
+  +`<linearGradient id="gNight" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5B5FA8"/><stop offset="1" stop-color="#8E7BD0"/></linearGradient>`
+  +`<linearGradient id="gRoyal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C79BF2"/><stop offset="1" stop-color="#8F62D6"/></linearGradient>`;}
+/* рог и радужная грива единорожки — в координатах котика 200×234 */
+function UNI_D(L){const cols=['#FF9FB0','#FFC58A','#FFE98A','#9FE3B4','#9CC9FF','#C9A6F5'];
+  let s=cols.map((c,i)=>`<path d="M${70+i*4},${44-i*1} q-8,-16 4,-22 q2,12 10,18z" fill="${c}" stroke="${L}" stroke-width="1.8" stroke-linejoin="round" transform="rotate(${-30+i*12} ${100} ${60})"/>`).join('');
+  s+=`<path d="M91,38 L100,-12 L109,38 Z" fill="url(#gGold)" stroke="${L}" stroke-width="2.6" stroke-linejoin="round"/><path d="M93,30 L106,24 M95,20 L104,14 M97,10 L102,6" stroke="#E9A132" stroke-width="2" stroke-linecap="round"/>`;
+  s+=STAR(46,128,5,'#FFE98A',L)+STAR(154,130,4.5,'#C9A6F5',L);return s;}
+
+/* ---------- новая экономика: всё дороже, награда растёт ---------- */
+Object.keys(IT).forEach(k=>{IT[k].p=IT[k].p*3;});
+if(!S.eco){S.fish=S.fish*3;S.eco=1;save();}
+function mProg(){mInit();return mDone()+(S.unlocked-1);}
+const NEW_IT={
+  ballrb:{c:'toy',n:'Радужный мяч',p:60,req:2,d:()=>`${SH(50,90,32)}<circle cx="50" cy="58" r="30" fill="url(#gRainbowH)" stroke="${L_}" stroke-width="3"/><ellipse cx="38" cy="42" rx="9" ry="5" fill="#fff" opacity=".8" transform="rotate(-25 38 42)"/>`},
+  butterfly:{c:'toy',n:'Бабочка на пружинке',p:80,req:3,d:()=>`${SH(50,96,26)}<rect x="30" y="86" width="40" height="10" rx="5" fill="url(#gWoodD)" stroke="${L_}" stroke-width="2.4"/><path d="M50,86 q-8,-8 0,-14 q8,-6 0,-14 q-8,-6 0,-14" stroke="${L_}" stroke-width="2.2" fill="none"/><path d="M50,40 C30,18 14,30 24,44 C14,54 34,62 50,46Z" fill="#FFB0C6" stroke="${L_}" stroke-width="2.4"/><path d="M50,40 C70,18 86,30 76,44 C86,54 66,62 50,46Z" fill="#B9A6F0" stroke="${L_}" stroke-width="2.4"/><ellipse cx="50" cy="42" rx="3.5" ry="10" fill="${L_}"/><circle cx="32" cy="36" r="4" fill="#fff" opacity=".7"/><circle cx="68" cy="36" r="4" fill="#fff" opacity=".7"/>`},
+  robomouse:{c:'toy',n:'Робо-мышка',p:120,req:5,d:()=>`${SH(50,88,38)}<path d="M84,70 Q100,60 96,44" stroke="${L_}" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M12,74 Q14,36 50,36 Q86,38 88,74 Z" fill="url(#gSilver)" stroke="${L_}" stroke-width="3" stroke-linejoin="round"/><circle cx="34" cy="36" r="11" fill="url(#gSilver)" stroke="${L_}" stroke-width="3"/><circle cx="26" cy="56" r="5" fill="#9CC9FF" stroke="${L_}" stroke-width="2"/><circle cx="27" cy="55" r="1.6" fill="#fff"/><circle cx="34" cy="80" r="7" fill="${L_}"/><circle cx="68" cy="80" r="7" fill="${L_}"/><path d="M50,36 V22" stroke="${L_}" stroke-width="2.4"/><circle cx="50" cy="19" r="4" fill="#FF8FB1" stroke="${L_}" stroke-width="2"/>`},
+  moon:{c:'wall',n:'Ночник-луна',p:130,req:6,d:()=>`<path d="M60,12 A38,38 0 1 0 84,74 A30,30 0 1 1 60,12Z" fill="url(#gGold)" stroke="${L_}" stroke-width="3" stroke-linejoin="round"/>${STAR(78,26,7,'#FFF1C7',L_)}${STAR(86,48,5,'#FFF1C7',L_)}<circle cx="40" cy="50" r="3" fill="${L_}"/><path d="M34,62 q6,5 12,0" stroke="${L_}" stroke-width="2.2" fill="none" stroke-linecap="round"/>`},
+  'rug-cloud':{c:'rug',n:'Ковёр-облако',p:150,req:8,d:()=>`<path d="M10,66 Q2,50 18,44 Q22,28 40,34 Q52,20 66,32 Q84,28 86,44 Q100,50 92,66 Q96,82 76,80 Q62,92 46,84 Q28,92 20,80 Q4,80 10,66Z" fill="#FFFFFF" stroke="${L_}" stroke-width="3"/><path d="M24,62 Q50,52 78,62" stroke="#DDEBFF" stroke-width="6" fill="none" stroke-linecap="round"/>`},
+  starsky:{c:'wall',n:'Картина «Звёздное небо»',p:180,req:9,d:()=>`<rect x="8" y="12" width="84" height="66" rx="8" fill="url(#gGold)" stroke="${L_}" stroke-width="3"/><rect x="16" y="20" width="68" height="50" rx="5" fill="url(#gNight)"/>${STAR(30,34,5,'#FFE98A')}${STAR(56,30,4,'#FFF1C7')}${STAR(72,44,6,'#FFE98A')}${STAR(40,56,3.5,'#FFF1C7')}<path d="M64,60 A10,10 0 1 0 74,52 A8,8 0 1 1 64,60Z" fill="#FFF1C7"/>`},
+  rbscarf:{c:'neck',n:'Радужный шарф',p:200,req:10},
+  glasses:{c:'head',n:'Очки-сердечки',p:160,req:7},
+  'bowl-crystal':{c:'bowl',n:'Хрустальная миска',p:260,req:12,d:()=>`${SH(50,94,42)}<path d="M10,56 L90,56 Q86,92 50,92 Q14,92 10,56Z" fill="url(#gCrystal)" stroke="${L_}" stroke-width="3" stroke-linejoin="round"/><path d="M26,60 L34,88 M50,60 V92 M74,60 L66,88" stroke="#B7D8F5" stroke-width="2"/><ellipse cx="50" cy="56" rx="40" ry="9" fill="#F4FAFF" stroke="${L_}" stroke-width="3"/>${STAR(50,52,6,'#FFE98A',L_)}<path d="M18,64 Q22,80 34,86" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>`},
+  portrait:{c:'wall',n:'Портрет моего котика',p:300,req:14,d:()=>`<rect x="10" y="6" width="80" height="88" rx="10" fill="url(#gGold)" stroke="${L_}" stroke-width="3"/><rect x="18" y="14" width="64" height="72" rx="6" fill="#FFF5F9"/><g transform="translate(24,16) scale(.26)">${catInner(S.cat||'ginger',{mood:'happy',wear:S.wear})}</g>`},
+  fountain:{c:'floor',n:'Фонтанчик для котика',p:320,req:15,d:()=>`${SH(50,96,40)}<path d="M14,66 L86,66 L80,94 L20,94Z" fill="url(#gBowlB)" stroke="${L_}" stroke-width="3" stroke-linejoin="round"/><ellipse cx="50" cy="66" rx="36" ry="8" fill="url(#gWater)" stroke="${L_}" stroke-width="3"/><rect x="44" y="36" width="12" height="30" rx="4" fill="url(#gSilver)" stroke="${L_}" stroke-width="2.4"/><path d="M50,36 Q40,14 26,40 M50,36 Q60,14 74,40 M50,36 V12" stroke="#7FC4F2" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="26" cy="46" r="2.5" fill="#7FC4F2"/><circle cx="74" cy="46" r="2.5" fill="#7FC4F2"/>`},
+  royalbed:{c:'bed',n:'Королевская кровать',p:600,req:18,d:()=>`${SH(50,98,46)}<path d="M16,10 Q50,-2 84,10 L84,40 L16,40Z" fill="url(#gRoyal)" stroke="${L_}" stroke-width="3" stroke-linejoin="round"/><path d="M16,10 Q10,50 18,70 M84,10 Q90,50 82,70" stroke="#C79BF2" stroke-width="6" fill="none"/><rect x="8" y="58" width="84" height="34" rx="12" fill="url(#gGold)" stroke="${L_}" stroke-width="3"/><path d="M14,62 Q50,48 86,62 L86,74 Q50,62 14,74Z" fill="url(#gCush)" stroke="${L_}" stroke-width="2.4"/><path d="M38,8 L50,-4 L62,8" fill="url(#gGold)" stroke="${L_}" stroke-width="2"/><circle cx="50" cy="78" r="5" fill="#FF8FB1" stroke="${L_}" stroke-width="2"/>`},
+  'rug-royal':{c:'rug',n:'Королевский ковёр',p:420,req:20,d:()=>`<ellipse cx="50" cy="60" rx="47" ry="25" fill="url(#gRoyal)" stroke="${L_}" stroke-width="3"/><ellipse cx="50" cy="60" rx="36" ry="17" fill="none" stroke="#FFD45E" stroke-width="3"/><ellipse cx="50" cy="60" rx="24" ry="10" fill="#FFD45E" opacity=".6"/>${STAR(50,60,6,'#FFF1C7',L_)}`},
+  unicat:{c:'pet',n:'Котик-единорожка',p:1200,req:20},
+  piano:{c:'floor',n:'Пианино',p:520,req:23,d:()=>`${SH(50,98,44)}<rect x="8" y="20" width="84" height="74" rx="6" fill="url(#gWoodD)" stroke="${L_}" stroke-width="3"/><rect x="14" y="52" width="72" height="16" fill="#FFFFFF" stroke="${L_}" stroke-width="2"/>${[0,1,2,3,4,5,6,7].map(i=>`<path d="M${23+i*9},52 V68" stroke="${L_}" stroke-width="1.2"/>`).join('')}${[0,1,3,4,5].map(i=>`<rect x="${20+i*9}" y="52" width="5" height="9" fill="${L_}"/>`).join('')}<rect x="30" y="26" width="40" height="16" rx="3" fill="#FFF5F9" stroke="${L_}" stroke-width="2"/><path d="M38,38 V30 l6,-2 v8 M52,38 V30 l6,-2 v8" stroke="${L_}" stroke-width="1.6" fill="none"/>`},
+  tower:{c:'floor',n:'Большая башня-когтеточка',p:700,req:27,d:()=>`${SH(50,98,42)}<rect x="12" y="86" width="76" height="10" rx="5" fill="url(#gWoodD)" stroke="${L_}" stroke-width="3"/><rect x="42" y="12" width="16" height="76" fill="#F4D9B0" stroke="${L_}" stroke-width="3"/><path d="M42,20 l16,5 M42,32 l16,5 M42,44 l16,5 M42,56 l16,5 M42,68 l16,5 M42,80 l16,5" stroke="#CFA06E" stroke-width="2.2"/><rect x="14" y="48" width="38" height="10" rx="5" fill="url(#gRoyal)" stroke="${L_}" stroke-width="2.6"/><rect x="48" y="30" width="40" height="10" rx="5" fill="url(#gCush)" stroke="${L_}" stroke-width="2.6"/><rect x="26" y="4" width="48" height="12" rx="6" fill="url(#gRoyal)" stroke="${L_}" stroke-width="2.6"/><circle cx="80" cy="50" r="6" fill="url(#gYarn)" stroke="${L_}" stroke-width="2"/><path d="M80,40 v4" stroke="${L_}" stroke-width="1.6"/>`},
+  rbcrown:{c:'head',n:'Радужная корона',p:900,req:32}
+};
+Object.assign(IT,NEW_IT);
+WEAR_D.glasses=L=>`<g fill="#FF8FB1" fill-opacity=".55" stroke="${L}" stroke-width="2.6" stroke-linejoin="round">${[76,124].map(x=>`<path d="M${x},${100} C${x-24},${84} ${x-16},${70} ${x},${80} C${x+16},${70} ${x+24},${84} ${x},${100}Z"/>`).join('')}</g><path d="M90,84 Q100,78 110,84" stroke="${L}" stroke-width="2.6" fill="none"/>`;
+WEAR_D.rbscarf=L=>`<path d="M45,121 Q100,150 155,121 L158,141 Q100,171 42,141 Z" fill="url(#gRainbowH)" stroke="${L}" stroke-width="2.6" stroke-linejoin="round"/><path d="M114,147 L133,190 L117,195 L102,151 Z" fill="url(#gRainbowT)" stroke="${L}" stroke-width="2.6" stroke-linejoin="round"/>`;
+WEAR_D.rbcrown=L=>`<path d="M66,44 L60,6 L82,24 L100,-6 L118,24 L140,6 L134,44 Z" fill="url(#gGold)" stroke="${L}" stroke-width="2.6" stroke-linejoin="round"/>${['#FF9FB0','#FFC58A','#9FE3B4','#9CC9FF','#C9A6F5'].map((c,i)=>`<circle cx="${74+i*13}" cy="34" r="4.6" fill="${c}" stroke="${L}" stroke-width="1.6"/>`).join('')}${STAR(100,-6,6,'#FFF1C7',L)}`;
+IT_ORDER.push('glasses','rbcrown','rbscarf','ballrb','butterfly','robomouse','royalbed','bowl-crystal','moon','starsky','portrait','fountain','piano','tower','rug-cloud','rug-royal','unicat');
+TABS.push({id:'pets',n:'Питомцы',c:['pet']});
+
+/* ---------- звуки: мурлыканье (шум с пульсацией ~25 Гц) ---------- */
+function purr(len,vol){try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();const t0=AC.currentTime,d=len||1.6;
+  const buf=AC.createBuffer(1,Math.floor(AC.sampleRate*d),AC.sampleRate),ch=buf.getChannelData(0);let last=0;
+  for(let i=0;i<ch.length;i++){const w=Math.random()*2-1;last=(last+.02*w)/1.02;const t=i/AC.sampleRate;const pulse=Math.pow(Math.max(0,Math.sin(2*Math.PI*24*t)),2);const breath=.55+.45*Math.sin(2*Math.PI*t/(d/1.5));ch[i]=last*3.5*pulse*breath;}
+  const src=AC.createBufferSource();src.buffer=buf;const lp=AC.createBiquadFilter();lp.type='lowpass';lp.frequency.value=380;const g=AC.createGain();g.gain.setValueAtTime(0,t0);g.gain.linearRampToValueAtTime(vol||.9,t0+.15);g.gain.setValueAtTime(vol||.9,t0+d-.3);g.gain.linearRampToValueAtTime(0,t0+d);
+  src.connect(lp);lp.connect(g);g.connect(AC.destination);src.start(t0);src.stop(t0+d);}catch(e){}}
+function meow(){try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();const t0=AC.currentTime;const o=AC.createOscillator(),f=AC.createBiquadFilter(),g=AC.createGain();o.type='sawtooth';
+  o.frequency.setValueAtTime(520,t0);o.frequency.linearRampToValueAtTime(820,t0+.18);o.frequency.linearRampToValueAtTime(480,t0+.55);f.type='bandpass';f.frequency.setValueAtTime(900,t0);f.frequency.linearRampToValueAtTime(1800,t0+.2);f.frequency.linearRampToValueAtTime(700,t0+.55);f.Q.value=3;
+  g.gain.setValueAtTime(0,t0);g.gain.linearRampToValueAtTime(.16,t0+.05);g.gain.setValueAtTime(.16,t0+.4);g.gain.linearRampToValueAtTime(0,t0+.6);o.connect(f);f.connect(g);g.connect(AC.destination);o.start(t0);o.stop(t0+.62);}catch(e){}}
+const purrSoft=()=>purr(.9,.5);
+
+/* ---------- питомцы в комнате ---------- */
+const PETS=()=>{const a=[{id:'main',t:S.cat||'ginger',wear:S.wear,sc:.6,x:140,y:152}];if(S.pet2==='unicat')a.push({id:'uni',t:'unicorn',wear:{},sc:.5,x:236,y:168});return a;};
+function petG(p,mood){return `<g class="rpet" id="rp-${p.id}" data-pet="${p.id}" style="transform:translate(${p.x}px,${p.y}px)"><g class="rflip" style="transform-origin:${100*p.sc}px 0"><g transform="scale(${p.sc})"><g class="rbody">${catInner(p.t,{wear:p.wear,mood})}</g></g></g><text class="zz" x="${150*p.sc}" y="${30*p.sc}" font-family="Comfortaa" font-weight="700" font-size="20" fill="#7E6BD0">z z</text></g>`;}
+function petsRoom(mood){return PETS().map(p=>petG(p,mood)).join('');}
+const PST={};
+function petSpots(p){const sc=p.sc,w=200*sc,h=211*sc;const foot=y=>y-h;const sp=[];
+  for(let i=0;i<3;i++)sp.push({k:'walk',x:R(20,380-w-20),y:foot(R(262,290))});
+  if(S.bed){const big=['house','castle'].includes(S.bed);sp.push({k:big?'hide':'sleep',x:12+52-w/2,y:big?foot(272):foot(268)});}
+  if(S.bowl)sp.push({k:'eat',x:286+28-w*.85,y:foot(290)});
+  const toys=onIn('toy');const TS=[[100,248,.42],[248,254,.38],[348,260,.4]];toys.slice(0,3).forEach((id,i)=>{const t=TS[i];sp.push({k:'play',x:Math.max(0,Math.min(400-w,t[0]+20*t[2]-w*.75)),y:foot(t[1]+40)});});
+  return sp;}
+function petSet(el,p,mood){const b=el.querySelector('.rbody');if(b)b.innerHTML=catInner(p.t,{wear:p.wear,mood});el.classList.toggle('sleep',mood==='sleep');}
+function petTick(){const els=document.querySelectorAll('.rpet');if(!els.length)return;if(document.hidden)return;
+  PETS().forEach(p=>{const el=document.getElementById('rp-'+p.id);if(!el)return;const st=PST[p.id]=PST[p.id]||{x:p.x,y:p.y,busy:0,el:null};
+    if(st.el!==el){st.el=el;st.x=p.x;st.y=p.y;st.busy=Date.now()+R(1500,3500);}
+    if(Date.now()<st.busy)return;
+    const sp=pick(petSpots(p));const dx=sp.x-st.x,dy=sp.y-st.y,dist=Math.hypot(dx,dy);const dur=Math.max(.6,dist/70);
+    el.classList.remove('hid','play','eat');petSet(el,p,'normal');
+    const fl=el.querySelector('.rflip');if(Math.abs(dx)>4)fl.classList.toggle('left',dx>0);
+    el.classList.add('walking');el.style.transition=`transform ${dur}s linear`;el.style.transform=`translate(${sp.x}px,${sp.y}px)`;st.x=sp.x;st.y=sp.y;
+    const stay=sp.k==='sleep'?R(7000,11000):sp.k==='hide'?R(4000,6000):R(2500,5000);st.busy=Date.now()+dur*1000+stay;
+    setTimeout(()=>{if(!el.isConnected)return;el.classList.remove('walking');
+      if(sp.k==='sleep')petSet(el,p,'sleep');else if(sp.k==='hide')el.classList.add('hid');else if(sp.k==='play'){el.classList.add('play');petSet(el,p,'happy');}else if(sp.k==='eat')el.classList.add('eat');},dur*1000);});}
+setInterval(petTick,900);
+document.addEventListener('click',e=>{const g=e.target.closest('.rpet');if(!g)return;const id=g.dataset.pet;const p=PETS().find(x=>x.id===id);if(!p)return;
+  g.classList.remove('hid');petSet(g,p,'happy');if(Math.random()<.3)meow();else purr();const st=PST[id];if(st)st.busy=Date.now()+2500;
+  const box=g.closest('.roombox');if(box){const r=box.getBoundingClientRect(),gr=g.getBoundingClientRect();for(let i=0;i<3;i++){const h=document.createElement('div');h.className='heart';h.textContent='♥';h.style.left=(gr.left-r.left+gr.width/2+R(-30,30))+'px';h.style.top=(gr.top-r.top+gr.height*.2)+'px';h.style.animationDelay=(i*.15)+'s';box.appendChild(h);setTimeout(()=>h.remove(),1600);}}});
+document.documentElement.spellcheck=false;
+
+window.__kotiki={MT,MP:()=>MP,mStart,mProg,PETS,purr,renderModel,schemeMini,schemeLabel,GEN,LV,NLV,makeTask,evalExpr,plural,state:()=>S,task:()=>T,prog:()=>P,newTask,migrate,load,tm:()=>TM,tmStart,tmKey,tmPickQ:()=>tmPick()};
 render();
 })();
 </script>
