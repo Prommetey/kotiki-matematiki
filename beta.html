@@ -1363,12 +1363,12 @@ function mRender(){const x=MP.x,m=MT[MP.n-1];const two=Array.isArray(x.a);
   if(x.opts)ans=`<div class="mopts">${x.opts.map((o,i)=>`<button class="btn mopt ${MP.bad&&MP.bad.includes(i)?'dead':''}" data-mo="${i}" ${MP.wait?'disabled':''}>${esc(o)}</button>`).join('')}</div>`;
   else ans=`<div class="row" style="justify-content:center;align-items:center;gap:10px">${two?`<span>частное</span>`:''}<button class="box ${MP.act===0?'act':''}" data-mbox="0">${esc(MP.inp[0])}</button>${two?`<span>ост.</span><button class="box ${MP.act===1?'act':''}" data-mbox="1">${esc(MP.inp[1])}</button>`:''}</div>${MP.wait?'':`<div class="keypad">${[1,2,3,4,5,6,7,8,9,0].map(d=>`<button class="key" data-mk="${d}">${d}</button>`).join('')}<button class="key del" data-mk="del" style="grid-column:span 2">Стереть</button><button class="key ok" data-mk="ok" style="grid-column:span 3">Готово</button></div>`}`;
   const fb=MP.fb?`<div class="fb ${MP.fb.ok?'yes':'no'}">${MP.fb.t}</div>`:'';
-  app.innerHTML=topbar(m.t,true)+`<div class="card mcard pop">${dots}<div class="mq">${x.q}</div>${x.pic||''}${ans}${fb}
+  app.innerHTML=topbar(m.t,true)+`<div class="card mcard pop">${dots}<div class="mq">${/[а-яё]/i.test(x.q)?x.q:'<b>'+x.q+'</b>'}</div>${x.pic||''}${ans}${fb}
   <div class="row" style="justify-content:center">${MP.wait?`<button class="btn main" data-mact="next">${MP.i+1>=MROUND?'Итог':'Дальше'}</button>`:`<button class="btn small sky" data-mact="read">Прочитай мне</button><button class="btn small" data-mact="hint">Подсказка</button>`}</div></div>`;
 }
 function mCheck(v){const x=MP.x;let ok;if(Array.isArray(x.a))ok=+v[0]===x.a[0]&&+v[1]===x.a[1];else if(x.opts)ok=v===x.a;else ok=+v===x.a;
   if(ok){const first=MP.tries===0;if(first){MP.ok++;const g=mGain(MP.n);MP.fish+=g;S.fish+=g;save();}MP.wait=true;MP.fb={ok:true,t:`${first?'Верно! +'+mGain(MP.n)+' '+pw(mGain(MP.n),'fish')+'. ':'Теперь верно! '}<br><span class="msol">${x.sol}</span>`};chime();purrSoft();}
-  else{MP.tries++;if(MP.tries>=2){MP.wait=true;MP.fb={ok:false,t:`Ничего страшного! Правильно так:<br><span class="msol">${x.sol}</span>`};}else MP.fb={ok:false,t:`Не совсем. Подсказка: ${x.hint}`};}
+  else{MP.tries++;if(MP.tries>=2){MP.wait=true;MP.fb={ok:false,t:`Ничего страшного! Правильно так:<br><span class="msol">${x.sol}</span>`};}else{MP.fb={ok:false,t:`Не совсем. Подсказка: ${x.hint}`};MP.inp=['',''];MP.act=0;}}
   mRender();}
 function mKey(k){if(!MP||MP.wait)return;const two=Array.isArray(MP.x.a);const i=MP.act;
   if(k==='del'){MP.inp[i]=MP.inp[i].slice(0,-1);}
